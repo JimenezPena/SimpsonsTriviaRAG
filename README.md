@@ -186,6 +186,13 @@ PYTHONPATH=src python -m spanish_align.cli review          # whatever is still d
 
 Clips that are now accepted leave the queue and are linked; the rest are re-queued with their new best candidate (the old queue is saved as `review_queue.jsonl.bak`). The command aborts if the embeddings or translations are visibly incomplete (`--force` overrides it).
 
+**Adding a whole season.** One command runs the whole chain (script ingestion, export, translation, plots, re-matching of every unlinked clip, quiz pool, `MAX_SEASON`). Check first with `--dry-run`; if a quota stops it, run it again.
+
+```bash
+PYTHONPATH=src python -m spanish_align.new_season 12 --dry-run
+PYTHONPATH=src python -m spanish_align.new_season 12
+```
+
 **Season/episode hint.** If you know (or suspect) where a clip comes from, restrict the search so only those chunks compete: `ingest --urls clips.txt --scope S05` (also `5`, `S05E10`, `5x10`, or a list such as `5,6`); a line of the URL file can carry its own hint (`https://www.instagram.com/reel/XXXX/ S05E10`) and overrides `--scope`. In `review`, `--scope S05` restricts the whole session and the `f` key sets or clears the filter for the current clip (the hint is remembered in the queue). The hint narrows the candidates; it does not lower the thresholds, so a clip that really is from another episode still scores low.
 
 **Reprocessing everything from scratch:** move `data/ingest/ig_links.jsonl`, `data/ingest/review_queue.jsonl` and `data/ingest/chunks/` somewhere else (a backup folder) and run `ingest --urls <your list>` again, then `review` and `export_quiz_pool`. Starting from empty registries avoids stale links to chunks a clip no longer matches. Instagram rate-limits anonymous listing; if `collect_urls` returns errors or nothing, add `--cookies-from-browser safari` (or `chrome`, `firefox`).
