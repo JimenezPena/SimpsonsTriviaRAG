@@ -171,7 +171,7 @@ def _ro_connect():
 
 
 _NOT_SYNOPSIS = ("NOT EXISTS (SELECT 1 FROM embedding_metadata k WHERE k.id = e.id "
-                 "AND k.key = 'kind' AND k.string_value = 'synopsis')")
+                 "AND k.key = 'kind' AND k.string_value IN ('synopsis', 'wiki'))")
 
 
 def db_count():
@@ -263,6 +263,7 @@ def random_quiz_chunk(lang=None):
     
 
 SYNOPSIS_KIND = "synopsis"     # metadata "kind" of the plot documents (add_synopses_to_db)
+WIKI_KIND = "wiki"             # general Wikipedia articles (wiki.add_to_db)
 
 
 def clip_prompt(entry, lang=None):
@@ -283,10 +284,10 @@ def _where(season, *conds):
 
 def retrieve(vector_store, question, season=None, k=TOP_K):
     """Free-form Q&A: retrieves the k SCRIPT chunks most similar to the question
-    (the plot summaries stored in the same collection are excluded)."""
+    (the Wikipedia documents stored in the same collection are excluded)."""
     # langchain-chroma uses `filter` in its public API (with Chroma's where
     # syntax); passing `where` causes weird errors depending on the version
-    kwargs = {"k": k, "filter": _where(season, {"kind": {"$ne": SYNOPSIS_KIND}})}
+    kwargs = {"k": k, "filter": _where(season, {"kind": {"$nin": [SYNOPSIS_KIND, WIKI_KIND]}})}
     return vector_store.similarity_search_with_score(question, **kwargs)
 
 
@@ -295,6 +296,37 @@ def retrieve_synopsis(vector_store, question, season=None, k=1):
     DB has none, e.g. add_synopses_to_db has not been run)."""
     kwargs = {"k": k, "filter": _where(season, {"kind": {"$eq": SYNOPSIS_KIND}})}
     return vector_store.similarity_search_with_score(question, **kwargs)
+
+
+# --- Wikipedia articles (characters) in free-form Q&A -----------------------
+WIKI_TOP_K = 3            # article paragraphs sent at most
+WIKI_MARGIN = 0.02        # used if distance <= best script distance + margin (to calibrate)
+
+
+def wiki_for_question(vector_store, question, chunk_best_distance):
+    """[(doc, distance)] of the article paragraphs that match the question at
+    least as well as the script does ([] if none, or none is in the DB).
+    Articles belong to no season, so a season filter does not apply."""
+    hits = vector_store.similarity_search_with_score(
+        question, k=WIKI_TOP_K, filter={"kind": {"$eq": WIKI_KIND}})
+    return [(d, s) for d, s in hits if s <= chunk_best_distance + WIKI_MARGIN]
+
+
+def wiki_context(hits):
+    return "\n\n".join(f"[Wikipedia, {d.metadata['character']}: {d.metadata['section']}]\n"
+                       f"{d.page_content}" for d, _ in hits)
+
+
+def wiki_info(doc, score):
+    m = doc.metadata
+    return {"kind": WIKI_KIND, "character": m.get("character"), "section": m.get("section"),
+            "wiki_url": m.get("wiki_url"), "license": WIKI_LICENSE, "sent_to_llm": True,
+            "distance": round(float(score), 3), "text": doc.page_content}
+
+
+WIKI_NOTE = ("\nSome context blocks are Wikipedia articles about characters: you may use "
+             "them too, and when the answer comes from one, cite the article instead "
+             "of an episode.")
 
 
 # --- Wikipedia plot in free-form Q&A ----------------------------------------
@@ -460,6 +492,7 @@ def ask_anything(vector_store, season=None, verbose=False, top_n=TOP_K):
         return
 
     sent, not_sent = results[:TOP_K], results[TOP_K:]
+    wiki = wiki_for_question(vector_store, question, results[0][1])
 
     if verbose:
         print("\n" + "=" * 70)
@@ -477,21 +510,27 @@ def ask_anything(vector_store, season=None, verbose=False, top_n=TOP_K):
         f"{doc.page_content}"
         for doc, score in sent
     )
+    if wiki:
+        context = wiki_context(wiki) + "\n\n---\n\n" + context
+    system = ANSWER_SYSTEM + (WIKI_NOTE if wiki else "")
     prompt = f"Context:\n\n{context}\n\nQuestion: {question}"
 
     if verbose:
         print("🔍 VERBOSE — full prompt sent to the LLM:")
-        print(f"   system: {ANSWER_SYSTEM}")
+        print(f"   system: {system}")
         print(prompt)
         print("=" * 70)
 
     try:
-        out = ask_llm(prompt, system=ANSWER_SYSTEM)
+        out = ask_llm(prompt, system=system)
     except RuntimeError as e:
         print(f"⚠️  LLM error: {e}")
         return
     print(f"\n💬 {out}\n")
     # source list (compact) always shown, verbose or not
+    for d, score in wiki:
+        print(f"   📖 Wikipedia: {d.metadata['character']}, {d.metadata['section']} "
+              f"(distance {score:.3f}) → sent")
     for i, (doc, score) in enumerate(results, 1):
         m = doc.metadata
         tag = "→ sent" if i <= TOP_K else "  not sent"

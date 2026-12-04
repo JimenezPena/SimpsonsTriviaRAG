@@ -1,0 +1,254 @@
+{"id": "character:homer-simpson", "type": "character", "name": "Homer Simpson", "page": "Homer Simpson"}
+{"id": "character:marge-simpson", "type": "character", "name": "Marge Simpson", "page": "Marge Simpson"}
+{"id": "character:bart-simpson", "type": "character", "name": "Bart Simpson", "page": "Bart Simpson"}
+{"id": "character:lisa-simpson", "type": "character", "name": "Lisa Simpson", "page": "Lisa Simpson"}
+{"id": "character:maggie-simpson", "type": "character", "name": "Maggie Simpson", "page": "Maggie Simpson"}
+{"id": "character:ms-albright", "type": "character", "name": "Ms. Albright", "debut_season": 1}
+{"id": "character:jasper-beardly", "type": "character", "name": "Jasper Beardly", "debut_season": 1}
+{"id": "character:benjamin-doug-and-gary", "type": "character", "name": "Benjamin, Doug, and Gary", "debut_season": 5}
+{"id": "character:bill-and-marty", "type": "character", "name": "Bill and Marty", "debut_season": 2}
+{"id": "character:blinky", "type": "character", "name": "Blinky", "debut_season": 2}
+{"id": "character:blue-haired-lawyer", "type": "character", "name": "Blue-Haired Lawyer", "debut_season": 2}
+{"id": "character:wendell-borton", "type": "character", "name": "Wendell Borton", "debut_season": 1}
+{"id": "character:clancy-bouvier", "type": "character", "name": "Clancy Bouvier", "debut_season": 2}
+{"id": "character:jacqueline-bouvier", "type": "character", "name": "Jacqueline Bouvier", "debut_season": 2}
+{"id": "character:patty-bouvier", "type": "character", "name": "Patty Bouvier", "page": "Patty and Selma", "debut_season": 1}
+{"id": "character:selma-bouvier", "type": "character", "name": "Selma Bouvier", "page": "Patty and Selma", "debut_season": 1}
+{"id": "character:kent-brockman", "type": "character", "name": "Kent Brockman", "page": "Kent Brockman", "debut_season": 1}
+{"id": "character:bumblebee-man", "type": "character", "name": "Bumblebee Man", "debut_season": 4}
+{"id": "character:charles-montgomery-burns", "type": "character", "name": "Charles Montgomery Burns", "page": "Mr. Burns", "debut_season": 1}
+{"id": "character:capital-city-goofball", "type": "character", "name": "Capital City Goofball", "debut_season": 2}
+{"id": "character:carl-carlson", "type": "character", "name": "Carl Carlson", "debut_season": 1}
+{"id": "character:crazy-cat-lady", "type": "character", "name": "Crazy Cat Lady", "debut_season": 9}
+{"id": "character:gary-chalmers", "type": "character", "name": "Gary Chalmers", "debut_season": 4}
+{"id": "character:charlie", "type": "character", "name": "Charlie", "debut_season": 1}
+{"id": "character:chase-pyro", "type": "character", "name": "Chase (Pyro)", "debut_season": 8}
+{"id": "character:scott-christian", "type": "character", "name": "Scott Christian", "debut_season": 1}
+{"id": "character:lewis-clark", "type": "character", "name": "Lewis Clark", "debut_season": 1}
+{"id": "character:comic-book-guy", "type": "character", "name": "Comic Book Guy", "page": "Comic Book Guy", "debut_season": 2}
+{"id": "character:mr-costington", "type": "character", "name": "Mr. Costington", "debut_season": 9}
+{"id": "character:database", "type": "character", "name": "Database", "debut_season": 6}
+{"id": "character:disco-stu", "type": "character", "name": "Disco Stu", "debut_season": 7}
+{"id": "character:dolph", "type": "character", "name": "Dolph", "debut_season": 1}
+{"id": "character:lunchlady-dora", "type": "character", "name": "Lunchlady Dora", "debut_season": 3}
+{"id": "character:duffman", "type": "character", "name": "Duffman", "page": "Duffman", "debut_season": 9}
+{"id": "character:eddie-and-lou", "type": "character", "name": "Eddie and Lou", "debut_season": 1}
+{"id": "character:fat-tony", "type": "character", "name": "Fat Tony", "page": "Fat Tony (The Simpsons)", "debut_season": 3}
+{"id": "character:maude-flanders", "type": "character", "name": "Maude Flanders", "debut_season": 2}
+{"id": "character:ned-flanders", "type": "character", "name": "Ned Flanders", "page": "Ned Flanders", "debut_season": 1}
+{"id": "character:rod-flanders", "type": "character", "name": "Rod Flanders", "debut_season": 1}
+{"id": "character:todd-flanders", "type": "character", "name": "Todd Flanders", "debut_season": 1}
+{"id": "character:frankie-the-squealer", "type": "character", "name": "Frankie the Squealer", "debut_season": 12}
+{"id": "character:professor-jonathan-frink", "type": "character", "name": "Professor Jonathan Frink", "page": "Professor Frink", "debut_season": 2}
+{"id": "character:alice-glick", "type": "character", "name": "Alice Glick", "debut_season": 2}
+{"id": "character:god", "type": "character", "name": "God", "debut_season": 2}
+{"id": "character:barney-gumble", "type": "character", "name": "Barney Gumble", "page": "Barney Gumble", "debut_season": 1}
+{"id": "character:gil-gunderson", "type": "character", "name": "Gil Gunderson", "debut_season": 9}
+{"id": "character:the-happy-little-elves", "type": "character", "name": "The Happy Little Elves", "debut_season": 1}
+{"id": "character:herman-hermann", "type": "character", "name": "Herman Hermann", "debut_season": 1}
+{"id": "character:bernice-hibbert", "type": "character", "name": "Bernice Hibbert"}
+{"id": "character:dr-julius-hibbert", "type": "character", "name": "Dr. Julius Hibbert", "page": "Dr. Hibbert", "debut_season": 2}
+{"id": "character:elizabeth-hoover", "type": "character", "name": "Elizabeth Hoover", "debut_season": 2}
+{"id": "character:lionel-hutz", "type": "character", "name": "Lionel Hutz", "page": "Lionel Hutz", "debut_season": 2}
+{"id": "character:itchy-scratchy", "type": "character", "name": "Itchy & Scratchy"}
+{"id": "character:snake-jailbird", "type": "character", "name": "Snake Jailbird", "debut_season": 2}
+{"id": "character:jimbo-jones", "type": "character", "name": "Jimbo Jones", "debut_season": 1}
+{"id": "character:kang-and-kodos", "type": "character", "name": "Kang and Kodos", "page": "Kang and Kodos", "debut_season": 2}
+{"id": "character:princess-kashmir", "type": "character", "name": "Princess Kashmir", "debut_season": 1}
+{"id": "character:edna-krabappel", "type": "character", "name": "Edna Krabappel", "page": "Edna Krabappel", "debut_season": 1}
+{"id": "character:rabbi-hyman-krustofsky", "type": "character", "name": "Rabbi Hyman Krustofsky", "debut_season": 3}
+{"id": "character:krusty-the-clown", "type": "character", "name": "Krusty the Clown", "page": "Krusty the Clown"}
+{"id": "character:cookie-kwan", "type": "character", "name": "Cookie Kwan", "debut_season": 9}
+{"id": "character:dewey-largo", "type": "character", "name": "Dewey Largo", "debut_season": 1}
+{"id": "character:legs-and-louie", "type": "character", "name": "Legs and Louie", "debut_season": 3}
+{"id": "character:leopold", "type": "character", "name": "Leopold", "debut_season": 5}
+{"id": "character:lenny-leonard", "type": "character", "name": "Lenny Leonard", "debut_season": 1}
+{"id": "character:leprechaun", "type": "character", "name": "Leprechaun", "debut_season": 9}
+{"id": "character:helen-lovejoy", "type": "character", "name": "Helen Lovejoy", "debut_season": 1}
+{"id": "character:reverend-timothy-lovejoy", "type": "character", "name": "Reverend Timothy Lovejoy", "page": "Reverend Lovejoy", "debut_season": 1}
+{"id": "character:lurleen-lumpkin", "type": "character", "name": "Lurleen Lumpkin", "debut_season": 3}
+{"id": "character:otto-mann", "type": "character", "name": "Otto Mann", "debut_season": 1}
+{"id": "character:captain-horatio-mccallister", "type": "character", "name": "Captain Horatio McCallister", "debut_season": 4}
+{"id": "character:roger-meyers-jr", "type": "character", "name": "Roger Meyers Jr.", "debut_season": 2}
+{"id": "character:troy-mcclure", "type": "character", "name": "Troy McClure", "page": "Troy McClure", "debut_season": 2}
+{"id": "character:hans-moleman", "type": "character", "name": "Hans Moleman", "debut_season": 2}
+{"id": "character:dr-marvin-monroe", "type": "character", "name": "Dr. Marvin Monroe", "debut_season": 1}
+{"id": "character:eddie-muntz", "type": "character", "name": "Eddie Muntz", "debut_season": 4}
+{"id": "character:mrs-muntz", "type": "character", "name": "Mrs. Muntz"}
+{"id": "character:nelson-muntz", "type": "character", "name": "Nelson Muntz", "page": "Nelson Muntz", "debut_season": 1}
+{"id": "character:captain-lance-murdock", "type": "character", "name": "Captain Lance Murdock", "debut_season": 2}
+{"id": "character:bleeding-gums-murphy", "type": "character", "name": "Bleeding Gums Murphy", "debut_season": 1}
+{"id": "character:lindsey-naegle", "type": "character", "name": "Lindsey Naegle", "debut_season": 8}
+{"id": "character:apu-nahasapeemapetilon", "type": "character", "name": "Apu Nahasapeemapetilon", "page": "Apu Nahasapeemapetilon", "debut_season": 1}
+{"id": "character:manjula-nahasapeemapetilon", "type": "character", "name": "Manjula Nahasapeemapetilon", "debut_season": 7}
+{"id": "character:sanjay-nahasapeemapetilon", "type": "character", "name": "Sanjay Nahasapeemapetilon", "debut_season": 2}
+{"id": "character:jake", "type": "character", "name": "Jake", "debut_season": 2}
+{"id": "character:old-jewish-man", "type": "character", "name": "Old Jewish Man", "debut_season": 4}
+{"id": "character:herbert-powell", "type": "character", "name": "Herbert Powell", "debut_season": 2}
+{"id": "character:janey-powell", "type": "character", "name": "Janey Powell", "debut_season": 1}
+{"id": "character:ruth-powers", "type": "character", "name": "Ruth Powers", "debut_season": 4}
+{"id": "character:gareth-prince", "type": "character", "name": "Gareth Prince", "debut_season": 1}
+{"id": "character:gloria-prince", "type": "character", "name": "Gloria Prince", "debut_season": 1}
+{"id": "character:martin-prince", "type": "character", "name": "Martin Prince", "debut_season": 1}
+{"id": "character:loren-pryor", "type": "character", "name": "Loren Pryor", "debut_season": 1}
+{"id": "character:arnie-pye", "type": "character", "name": "Arnie Pye", "debut_season": 3}
+{"id": "character:martha-quimby", "type": "character", "name": "Martha Quimby", "debut_season": 5}
+{"id": "character:mayor-diamond-joe-quimby", "type": "character", "name": "Mayor \"Diamond\" Joe Quimby", "page": "Mayor Quimby", "debut_season": 1}
+{"id": "character:radioactive-man", "type": "character", "name": "Radioactive Man", "debut_season": 2}
+{"id": "character:the-rich-texan", "type": "character", "name": "The Rich Texan", "debut_season": 5}
+{"id": "character:richard", "type": "character", "name": "Richard", "debut_season": 1}
+{"id": "character:luigi-risotto", "type": "character", "name": "Luigi Risotto", "debut_season": 5}
+{"id": "character:dr-nick-riviera", "type": "character", "name": "Dr. Nick Riviera", "debut_season": 2}
+{"id": "character:santa-s-little-helper", "type": "character", "name": "Santa's Little Helper", "page": "Santa's Little Helper", "debut_season": 1}
+{"id": "character:sherri-and-terri", "type": "character", "name": "Sherri and Terri", "debut_season": 1}
+{"id": "character:dave-shutton", "type": "character", "name": "Dave Shutton", "debut_season": 2}
+{"id": "character:robert-terwilliger-sideshow-bob", "type": "character", "name": "Robert Terwilliger/Sideshow Bob", "page": "Sideshow Bob", "debut_season": 1}
+{"id": "character:sideshow-mel", "type": "character", "name": "Sideshow Mel", "debut_season": 2}
+{"id": "character:grampa-simpson", "type": "character", "name": "Grampa Simpson", "page": "Grampa Simpson"}
+{"id": "character:mona-simpson", "type": "character", "name": "Mona Simpson", "debut_season": 2}
+{"id": "character:agnes-skinner", "type": "character", "name": "Agnes Skinner", "debut_season": 1}
+{"id": "character:seymour-skinner", "type": "character", "name": "Seymour Skinner", "page": "Principal Skinner", "debut_season": 1}
+{"id": "character:waylon-smithers", "type": "character", "name": "Waylon Smithers", "page": "Waylon Smithers", "debut_season": 1}
+{"id": "character:snowball-ii", "type": "character", "name": "Snowball II", "debut_season": 1}
+{"id": "character:roy-snyder", "type": "character", "name": "Roy Snyder", "debut_season": 1}
+{"id": "character:jebediah-springfield", "type": "character", "name": "Jebediah Springfield", "debut_season": 1}
+{"id": "character:cletus-spuckler", "type": "character", "name": "Cletus Spuckler", "debut_season": 5}
+{"id": "character:brandine-spuckler", "type": "character", "name": "Brandine Spuckler", "debut_season": 7}
+{"id": "character:squeaky-voiced-teen", "type": "character", "name": "Squeaky-Voiced Teen", "debut_season": 3}
+{"id": "character:moe-szyslak", "type": "character", "name": "Moe Szyslak", "page": "Moe Szyslak", "debut_season": 1}
+{"id": "character:drederick-tatum", "type": "character", "name": "Drederick Tatum", "debut_season": 2}
+{"id": "character:allison-taylor", "type": "character", "name": "Allison Taylor", "debut_season": 6}
+{"id": "character:mr-teeny", "type": "character", "name": "Mr. Teeny", "debut_season": 3}
+{"id": "character:johnny-tightlips", "type": "character", "name": "Johnny Tightlips", "debut_season": 12}
+{"id": "character:kirk-van-houten", "type": "character", "name": "Kirk Van Houten", "debut_season": 3}
+{"id": "character:luann-van-houten", "type": "character", "name": "Luann Van Houten", "debut_season": 3}
+{"id": "character:milhouse-van-houten", "type": "character", "name": "Milhouse Van Houten", "page": "Milhouse Van Houten", "debut_season": 1}
+{"id": "character:police-chief-clancy-wiggum", "type": "character", "name": "Police Chief Clancy Wiggum", "page": "Chief Wiggum", "debut_season": 1}
+{"id": "character:ralph-wiggum", "type": "character", "name": "Ralph Wiggum", "page": "Ralph Wiggum", "debut_season": 1}
+{"id": "character:sarah-wiggum", "type": "character", "name": "Sarah Wiggum", "debut_season": 4}
+{"id": "character:groundskeeper-willie", "type": "character", "name": "Groundskeeper Willie", "page": "Groundskeeper Willie", "debut_season": 2}
+{"id": "character:raphael", "type": "character", "name": "Raphael", "debut_season": 2}
+{"id": "character:rainier-wolfcastle-mcbain", "type": "character", "name": "Rainier Wolfcastle (McBain)", "debut_season": 2}
+{"id": "character:the-yes-guy", "type": "character", "name": "The Yes Guy", "debut_season": 10}
+{"id": "character:artie-ziff", "type": "character", "name": "Artie Ziff", "debut_season": 2}
+{"id": "character:ter-z-rker", "type": "character", "name": "Üter Zörker", "debut_season": 5}
+{"id": "character:kearney-zzyzwicz", "type": "character", "name": "Kearney Zzyzwicz", "debut_season": 1}
+{"id": "character:patty-and-selma-bouvier", "type": "character", "name": "Patty and Selma Bouvier"}
+{"id": "character:selma-s-husbands", "type": "character", "name": "Selma's husbands"}
+{"id": "character:dogs", "type": "character", "name": "Dogs"}
+{"id": "character:cats", "type": "character", "name": "Cats"}
+{"id": "episode:good-night", "type": "episode", "name": "Good Night"}
+{"id": "occupation:safety-inspector-at-springfield-nuclear-power-plant", "type": "occupation", "name": "Safety inspector at Springfield Nuclear Power Plant"}
+{"id": "occupation:various-others", "type": "occupation", "name": "Various others"}
+{"id": "place:742-evergreen-terrace-springfield-united-states", "type": "place", "name": "742 Evergreen Terrace, Springfield, United States"}
+{"id": "occupation:housewife", "type": "occupation", "name": "Housewife"}
+{"id": "occupation:4th-grade-student-at-springfield-elementary-school", "type": "occupation", "name": "4th-grade student at Springfield Elementary School"}
+{"id": "occupation:2nd-grader-at-springfield-elementary-school", "type": "occupation", "name": "2nd grader at Springfield Elementary School"}
+{"id": "place:742-evergreen-terrace-springfield", "type": "place", "name": "742 Evergreen Terrace, Springfield"}
+{"id": "episode:the-telltale-head", "type": "episode", "name": "The Telltale Head", "season": 1}
+{"id": "episode:homer-s-odyssey", "type": "episode", "name": "Homer's Odyssey", "season": 1}
+{"id": "episode:homer-goes-to-college", "type": "episode", "name": "Homer Goes to College", "season": 5}
+{"id": "episode:bart-vs-thanksgiving", "type": "episode", "name": "Bart vs. Thanksgiving", "season": 2}
+{"id": "episode:two-cars-in-every-garage-and-three-eyes-on-every-fish", "type": "episode", "name": "Two Cars in Every Garage and Three Eyes on Every Fish", "season": 2}
+{"id": "episode:bart-gets-hit-by-a-car", "type": "episode", "name": "Bart Gets Hit by a Car", "season": 2}
+{"id": "episode:the-way-we-was", "type": "episode", "name": "The Way We Was", "season": 2}
+{"id": "episode:simpsons-roasting-on-an-open-fire", "type": "episode", "name": "Simpsons Roasting on an Open Fire", "season": 1}
+{"id": "occupation:civil-servants-dmv", "type": "occupation", "name": "Civil servants, DMV"}
+{"id": "episode:krusty-gets-busted", "type": "episode", "name": "Krusty Gets Busted", "season": 1}
+{"id": "occupation:news-anchor", "type": "occupation", "name": "News anchor"}
+{"id": "episode:itchy-scratchy-the-movie", "type": "episode", "name": "Itchy & Scratchy: The Movie", "season": 4}
+{"id": "occupation:owner-of-the-springfield-nuclear-power-plant", "type": "occupation", "name": "Owner of the Springfield Nuclear Power Plant"}
+{"id": "episode:dancin-homer", "type": "episode", "name": "Dancin' Homer", "season": 2}
+{"id": "episode:homer-s-night-out", "type": "episode", "name": "Homer's Night Out", "season": 1}
+{"id": "episode:girly-edition", "type": "episode", "name": "Girly Edition", "season": 9}
+{"id": "episode:whacking-day", "type": "episode", "name": "Whacking Day", "season": 4}
+{"id": "episode:life-on-the-fast-lane", "type": "episode", "name": "Life on the Fast Lane", "season": 1}
+{"id": "episode:a-milhouse-divided", "type": "episode", "name": "A Milhouse Divided", "season": 8}
+{"id": "episode:three-men-and-a-comic-book", "type": "episode", "name": "Three Men and a Comic Book", "season": 2}
+{"id": "occupation:proprietor-of-the-android-s-dungeon-baseball-card-shop", "type": "occupation", "name": "Proprietor of The Android's Dungeon & Baseball Card Shop"}
+{"id": "episode:trash-of-the-titans", "type": "episode", "name": "Trash of the Titans", "season": 9}
+{"id": "episode:bart-s-comet", "type": "episode", "name": "Bart's Comet", "season": 6}
+{"id": "episode:two-bad-neighbors", "type": "episode", "name": "Two Bad Neighbors", "season": 7}
+{"id": "episode:lisa-s-pony", "type": "episode", "name": "Lisa's Pony", "season": 3}
+{"id": "episode:the-city-of-new-york-vs-homer-simpson", "type": "episode", "name": "The City of New York vs. Homer Simpson", "season": 9}
+{"id": "occupation:pitchman-for-duff-breweries", "type": "occupation", "name": "Pitchman for Duff Breweries"}
+{"id": "episode:there-s-no-disgrace-like-home", "type": "episode", "name": "There's No Disgrace Like Home", "season": 1}
+{"id": "episode:bart-the-murderer", "type": "episode", "name": "Bart the Murderer", "season": 3}
+{"id": "occupation:legitimate-businessman", "type": "occupation", "name": "\"Legitimate Businessman\""}
+{"id": "episode:dead-putting-society", "type": "episode", "name": "Dead Putting Society", "season": 2}
+{"id": "occupation:pharmaceutical-company-clerk-owner-of-the-leftorium-fourth-grade-teacher-at-springfield-elementary-school", "type": "occupation", "name": "Pharmaceutical company clerk , owner of the Leftorium , fourth grade teacher at Springfield Elementary School"}
+{"id": "episode:the-call-of-the-simpsons", "type": "episode", "name": "The Call of the Simpsons", "season": 1}
+{"id": "episode:insane-clown-poppy", "type": "episode", "name": "Insane Clown Poppy", "season": 12}
+{"id": "episode:old-money", "type": "episode", "name": "Old Money", "season": 2}
+{"id": "occupation:scientist-professor", "type": "occupation", "name": "Scientist, professor"}
+{"id": "occupation:barney-s-bowl-a-rama-helicopter-pilot-snowplow-driver-astronaut-military-service", "type": "occupation", "name": "Barney's Bowl-A-Rama  helicopter pilot, snowplow driver, astronaut, military service"}
+{"id": "episode:realty-bites", "type": "episode", "name": "Realty Bites", "season": 9}
+{"id": "episode:bart-the-general", "type": "episode", "name": "Bart the General", "season": 1}
+{"id": "episode:bart-s-dog-gets-an", "type": "episode", "name": "Bart's Dog Gets an "}
+{"id": "episode:bart-the-daredevil", "type": "episode", "name": "Bart the Daredevil", "season": 2}
+{"id": "occupation:doctor-at-springfield-general-hospital", "type": "occupation", "name": "Doctor at Springfield General Hospital"}
+{"id": "occupation:owner-at-m-d-family-practice", "type": "occupation", "name": "Owner at M.D. Family Practice"}
+{"id": "episode:brush-with-greatness", "type": "episode", "name": "Brush with Greatness", "season": 2}
+{"id": "occupation:lawyer", "type": "occupation", "name": "Lawyer"}
+{"id": "occupation:shoe-repair-expert", "type": "occupation", "name": "Shoe repair expert"}
+{"id": "occupation:real-estate-broker", "type": "occupation", "name": "Real estate broker"}
+{"id": "place:springfield", "type": "place", "name": "Springfield"}
+{"id": "episode:the-bart-simpson-show", "type": "episode", "name": "The Bart Simpson Show"}
+{"id": "episode:the-war-of-the-simpsons", "type": "episode", "name": "The War of the Simpsons", "season": 2}
+{"id": "episode:treehouse-of-horror", "type": "episode", "name": "Treehouse of Horror", "season": 2}
+{"id": "occupation:plotting-galactic-conquest-and-trying-to-understand-human-culture", "type": "occupation", "name": "Plotting galactic conquest and trying to understand human culture"}
+{"id": "episode:bart-the-genius", "type": "episode", "name": "Bart the Genius", "season": 1}
+{"id": "occupation:fourth-grade-teacher-at-springfield-elementary-school", "type": "occupation", "name": "Fourth grade teacher at Springfield Elementary School"}
+{"id": "episode:like-father-like-clown", "type": "episode", "name": "Like Father, Like Clown", "season": 3}
+{"id": "episode:the-krusty-the-clown-show", "type": "episode", "name": "The Krusty the Clown Show"}
+{"id": "occupation:television-clown", "type": "occupation", "name": "Television clown"}
+{"id": "episode:sweet-seymour-skinner-s-baadasssss-song", "type": "episode", "name": "Sweet Seymour Skinner's Baadasssss Song", "season": 5}
+{"id": "episode:this-little-wiggy", "type": "episode", "name": "This Little Wiggy", "season": 9}
+{"id": "occupation:minister-of-the-first-church-of-springfield", "type": "occupation", "name": "Minister of the First Church of Springfield"}
+{"id": "episode:colonel-homer", "type": "episode", "name": "Colonel Homer", "season": 3}
+{"id": "episode:new-kid-on-the-block", "type": "episode", "name": "New Kid on the Block", "season": 4}
+{"id": "episode:itchy-scratchy-marge", "type": "episode", "name": "Itchy & Scratchy & Marge", "season": 2}
+{"id": "episode:homer-vs-lisa-and-the-8th-commandment", "type": "episode", "name": "Homer vs. Lisa and the 8th Commandment", "season": 2}
+{"id": "occupation:actor-television-presenter", "type": "occupation", "name": "Actor, Television presenter"}
+{"id": "episode:principal-charming", "type": "episode", "name": "Principal Charming", "season": 2}
+{"id": "episode:brother-from-the-same-planet", "type": "episode", "name": "Brother from the Same Planet", "season": 4}
+{"id": "episode:tis-the-fifteenth-season", "type": "episode", "name": "Tis the Fifteenth Season"}
+{"id": "occupation:student-at-springfield-elementary-school", "type": "occupation", "name": "Student at Springfield Elementary School"}
+{"id": "episode:moaning-lisa", "type": "episode", "name": "Moaning Lisa", "season": 1}
+{"id": "episode:the-itchy-scratchy-poochie-show", "type": "episode", "name": "The Itchy & Scratchy & Poochie Show", "season": 8}
+{"id": "occupation:owner-operator-of-the-kwik-e-mart", "type": "occupation", "name": "Owner/operator of the Kwik-E-Mart"}
+{"id": "occupation:chief-of-springfield-volunteer-fire-department", "type": "occupation", "name": "Chief of Springfield Volunteer Fire Department"}
+{"id": "occupation:computer-scientist", "type": "occupation", "name": "Computer scientist"}
+{"id": "episode:much-apu-about-nothing", "type": "episode", "name": "Much Apu About Nothing", "season": 7}
+{"id": "episode:simpson-and-delilah", "type": "episode", "name": "Simpson and Delilah", "season": 2}
+{"id": "episode:krusty-gets-kancelled", "type": "episode", "name": "Krusty Gets Kancelled", "season": 4}
+{"id": "episode:oh-brother-where-art-thou", "type": "episode", "name": "Oh Brother, Where Art Thou?", "season": 2}
+{"id": "episode:homer-alone", "type": "episode", "name": "Homer Alone", "season": 3}
+{"id": "episode:bart-gets-famous", "type": "episode", "name": "Bart Gets Famous", "season": 5}
+{"id": "occupation:mayor-of-springfield", "type": "occupation", "name": "Mayor of Springfield"}
+{"id": "episode:pringfield-or-how-i-learned-to-stop-worrying-and-love-legalized-gambling", "type": "episode", "name": "$pringfield (Or, How I Learned to Stop Worrying and Love Legalized Gambling)", "season": 5}
+{"id": "occupation:former-television-personality", "type": "occupation", "name": "Former television personality"}
+{"id": "occupation:former-mayor", "type": "occupation", "name": "Former mayor"}
+{"id": "occupation:criminal", "type": "occupation", "name": "Criminal"}
+{"id": "episode:grandpa-and-the-kids", "type": "episode", "name": "Grandpa and the Kids"}
+{"id": "occupation:retired-farmer", "type": "occupation", "name": "Retired farmer"}
+{"id": "occupation:retired-salesperson", "type": "occupation", "name": "Retired salesperson"}
+{"id": "occupation:world-war-ii-veteran", "type": "occupation", "name": "World War II veteran"}
+{"id": "occupation:retired-professional-wrestler", "type": "occupation", "name": "Retired professional wrestler"}
+{"id": "place:springfield-retirement-castle-springfield-united-states", "type": "place", "name": "Springfield Retirement Castle, Springfield, United States"}
+{"id": "episode:the-crepes-of-wrath", "type": "episode", "name": "The Crepes of Wrath", "season": 1}
+{"id": "occupation:principal-of-springfield-elementary-school", "type": "occupation", "name": "Principal of Springfield Elementary School"}
+{"id": "occupation:consummate-executive-and-personal-assistant-to-mr-burns-at-the-springfield-nuclear-power-plant", "type": "occupation", "name": "Consummate executive and personal assistant to Mr. Burns at the Springfield Nuclear Power Plant"}
+{"id": "episode:bart-gets-an-elephant", "type": "episode", "name": "Bart Gets an Elephant", "season": 5}
+{"id": "episode:scenes-from-the-class-struggle-in-springfield", "type": "episode", "name": "Scenes from the Class Struggle in Springfield", "season": 7}
+{"id": "episode:dog-of-death", "type": "episode", "name": "Dog of Death", "season": 3}
+{"id": "occupation:bartender", "type": "occupation", "name": "Bartender"}
+{"id": "episode:lisa-s-rival", "type": "episode", "name": "Lisa's Rival", "season": 6}
+{"id": "episode:bart-s-friend-falls-in-love", "type": "episode", "name": "Bart's Friend Falls in Love", "season": 3}
+{"id": "episode:homer-defined", "type": "episode", "name": "Homer Defined", "season": 3}
+{"id": "occupation:police-chief-of-springfield", "type": "occupation", "name": "Police chief of Springfield"}
+{"id": "occupation:future-police-chief-of-springfield", "type": "occupation", "name": "Future Police Chief of Springfield"}
+{"id": "episode:duffless", "type": "episode", "name": "Duffless", "season": 4}
+{"id": "occupation:groundskeeper-janitor-at-springfield-elementary-school", "type": "occupation", "name": "Groundskeeper/Janitor at Springfield Elementary School"}
+{"id": "episode:mayored-to-the-mob", "type": "episode", "name": "Mayored to the Mob", "season": 10}
+{"id": "episode:treehouse-of-horror-iv", "type": "episode", "name": "Treehouse of Horror IV", "season": 5}

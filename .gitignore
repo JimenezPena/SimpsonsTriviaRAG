@@ -28,3 +28,6 @@ src/distill/images/
 # Distillation data (teacher outputs and splits)
 data/distill*/
 data/ingest/*.bak
+
+# local LLM replies of the graph extractor
+data/kg/llm_cache.jsonl

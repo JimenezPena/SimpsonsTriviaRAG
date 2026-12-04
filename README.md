@@ -278,3 +278,29 @@ No-License
 * If **2 of the 3 best paragraphs belong to the same episode**, the question is about the episode as a whole: the whole plot is shown (the best paragraph highlighted). Otherwise only that paragraph is shown.
 
 The block goes first among the sources, labelled "Wikipedia · episode plot summary" / "Wikipedia · plot summary paragraph", with the distance, a link to the article and the CC BY-SA 4.0 license; a credit line sits in the page footer. The same text is sent to the LLM as a `[Plot summary (Wikipedia) ...]` block. `SYNOPSIS_MARGIN` and `SYNOPSIS_PROBE` (top of that section in `trivia_gen.py`) tune the behaviour; the distances are shown in the web so you can calibrate them with real questions.
+
+---
+
+## 📚 General knowledge from Wikipedia: characters
+
+Besides the scripts, the RAG can use articles about the characters: *List of The Simpsons characters*, *Simpson family* and the dedicated pages they link to. Only characters that debuted up to season 12 (May 2001) get in; text about the making of the show (voices, writers, air dates, reception) or about later seasons is filtered out. The filters are heuristics: **read `data/wiki/report.md`**, which lists every excluded character and dropped sentence. `data/wiki/overrides.json` (`{"include": [...], "exclude": [...]}`) settles the doubtful ones.
+
+```bash
+pip install beautifulsoup4
+PYTHONPATH=src python -m wiki.build_characters --max-pages 5   # trial (Wikipedia API only)
+PYTHONPATH=src python -m wiki.build_characters
+PYTHONPATH=src python -m wiki.add_to_db --dry-run              # how many embedding requests
+PYTHONPATH=src python -m wiki.add_to_db                        # embeds and writes kind="wiki"
+```
+
+Then publish the DB (`db.tar.gz` to the `latest-db` release) **after** deploying this code: older code would treat the new documents as script chunks. The quiz and the script retrieval ignore them; free-form Q&A adds the paragraphs that match at least as well as the script (`WIKI_MARGIN` in `trivia_gen.py`). Text © Wikipedia contributors, CC BY-SA 4.0.
+
+### Knowledge graph (skeleton)
+
+```bash
+PYTHONPATH=src python -m kg.build --show "Homer Simpson"   # infoboxes, debuts, links; no API calls
+PYTHONPATH=src python -m kg.llm_extract                    # counts the LLM calls it would need
+PYTHONPATH=src python -m kg.llm_extract --limit 3          # small trial; cached and resumable
+```
+
+Node and relation types are in `src/kg/schema.py`. LLM relations are written apart (`data/kg/llm_edges.jsonl`). The graph is not used by the Q&A yet.

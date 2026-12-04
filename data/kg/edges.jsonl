@@ -1,0 +1,487 @@
+{"source": "character:homer-simpson", "relation": "debut_in", "target": "episode:good-night", "origin": "table"}
+{"source": "character:homer-simpson", "relation": "occupation", "target": "occupation:safety-inspector-at-springfield-nuclear-power-plant", "origin": "infobox"}
+{"source": "character:homer-simpson", "relation": "occupation", "target": "occupation:various-others", "origin": "infobox"}
+{"source": "character:homer-simpson", "relation": "mother", "target": "character:mona-simpson", "origin": "infobox", "detail": "mother; deceased"}
+{"source": "character:homer-simpson", "relation": "child", "target": "character:bart-simpson", "origin": "infobox"}
+{"source": "character:homer-simpson", "relation": "child", "target": "character:lisa-simpson", "origin": "infobox"}
+{"source": "character:homer-simpson", "relation": "child", "target": "character:maggie-simpson", "origin": "infobox"}
+{"source": "character:homer-simpson", "relation": "lives_at", "target": "place:742-evergreen-terrace-springfield-united-states", "origin": "infobox"}
+{"source": "character:marge-simpson", "relation": "debut_in", "target": "episode:good-night", "origin": "table"}
+{"source": "character:marge-simpson", "relation": "occupation", "target": "occupation:housewife", "origin": "infobox"}
+{"source": "character:marge-simpson", "relation": "father", "target": "character:clancy-bouvier", "origin": "infobox", "detail": "father; deceased"}
+{"source": "character:marge-simpson", "relation": "mother", "target": "character:jacqueline-bouvier", "origin": "infobox", "detail": "mother"}
+{"source": "character:marge-simpson", "relation": "relative", "target": "character:patty-bouvier", "origin": "infobox", "detail": "sister"}
+{"source": "character:marge-simpson", "relation": "spouse", "target": "character:homer-simpson", "origin": "infobox", "detail": "husband"}
+{"source": "character:marge-simpson", "relation": "child", "target": "character:bart-simpson", "origin": "infobox"}
+{"source": "character:marge-simpson", "relation": "child", "target": "character:lisa-simpson", "origin": "infobox"}
+{"source": "character:marge-simpson", "relation": "child", "target": "character:maggie-simpson", "origin": "infobox"}
+{"source": "character:marge-simpson", "relation": "lives_at", "target": "place:742-evergreen-terrace-springfield-united-states", "origin": "infobox"}
+{"source": "character:bart-simpson", "relation": "debut_in", "target": "episode:good-night", "origin": "table"}
+{"source": "character:bart-simpson", "relation": "occupation", "target": "occupation:4th-grade-student-at-springfield-elementary-school", "origin": "infobox"}
+{"source": "character:bart-simpson", "relation": "father", "target": "character:homer-simpson", "origin": "infobox", "detail": "father"}
+{"source": "character:bart-simpson", "relation": "mother", "target": "character:marge-simpson", "origin": "infobox", "detail": "mother"}
+{"source": "character:bart-simpson", "relation": "relative", "target": "character:lisa-simpson", "origin": "infobox", "detail": "sister"}
+{"source": "character:bart-simpson", "relation": "relative", "target": "character:maggie-simpson", "origin": "infobox", "detail": "sister"}
+{"source": "character:bart-simpson", "relation": "relative", "target": "character:grampa-simpson", "origin": "infobox", "detail": "grandfather"}
+{"source": "character:bart-simpson", "relation": "relative", "target": "character:mona-simpson", "origin": "infobox", "detail": "grandmother; deceased"}
+{"source": "character:bart-simpson", "relation": "relative", "target": "character:clancy-bouvier", "origin": "infobox", "detail": "grandfather; deceased"}
+{"source": "character:bart-simpson", "relation": "relative", "target": "character:jacqueline-bouvier", "origin": "infobox", "detail": "grandmother"}
+{"source": "character:bart-simpson", "relation": "relative", "target": "character:patty-bouvier", "origin": "infobox", "detail": "aunt"}
+{"source": "character:bart-simpson", "relation": "relative", "target": "character:herbert-powell", "origin": "infobox", "detail": "half-uncle"}
+{"source": "character:bart-simpson", "relation": "lives_at", "target": "place:742-evergreen-terrace-springfield-united-states", "origin": "infobox"}
+{"source": "character:lisa-simpson", "relation": "debut_in", "target": "episode:good-night", "origin": "table"}
+{"source": "character:lisa-simpson", "relation": "occupation", "target": "occupation:2nd-grader-at-springfield-elementary-school", "origin": "infobox"}
+{"source": "character:lisa-simpson", "relation": "father", "target": "character:homer-simpson", "origin": "infobox", "detail": "father"}
+{"source": "character:lisa-simpson", "relation": "mother", "target": "character:marge-simpson", "origin": "infobox", "detail": "mother"}
+{"source": "character:lisa-simpson", "relation": "relative", "target": "character:bart-simpson", "origin": "infobox", "detail": "brother"}
+{"source": "character:lisa-simpson", "relation": "relative", "target": "character:maggie-simpson", "origin": "infobox", "detail": "sister"}
+{"source": "character:lisa-simpson", "relation": "relative", "target": "character:grampa-simpson", "origin": "infobox", "detail": "grandfather"}
+{"source": "character:lisa-simpson", "relation": "relative", "target": "character:mona-simpson", "origin": "infobox", "detail": "grandmother; deceased"}
+{"source": "character:lisa-simpson", "relation": "relative", "target": "character:clancy-bouvier", "origin": "infobox", "detail": "grandfather; deceased"}
+{"source": "character:lisa-simpson", "relation": "relative", "target": "character:jacqueline-bouvier", "origin": "infobox", "detail": "grandmother"}
+{"source": "character:lisa-simpson", "relation": "relative", "target": "character:patty-bouvier", "origin": "infobox", "detail": "aunt"}
+{"source": "character:lisa-simpson", "relation": "relative", "target": "character:herbert-powell", "origin": "infobox", "detail": "half-uncle"}
+{"source": "character:lisa-simpson", "relation": "lives_at", "target": "place:742-evergreen-terrace-springfield-united-states", "origin": "infobox"}
+{"source": "character:maggie-simpson", "relation": "debut_in", "target": "episode:good-night", "origin": "table"}
+{"source": "character:maggie-simpson", "relation": "father", "target": "character:homer-simpson", "origin": "infobox", "detail": "father"}
+{"source": "character:maggie-simpson", "relation": "mother", "target": "character:marge-simpson", "origin": "infobox", "detail": "mother"}
+{"source": "character:maggie-simpson", "relation": "relative", "target": "character:bart-simpson", "origin": "infobox", "detail": "brother"}
+{"source": "character:maggie-simpson", "relation": "relative", "target": "character:lisa-simpson", "origin": "infobox", "detail": "sister"}
+{"source": "character:maggie-simpson", "relation": "relative", "target": "character:grampa-simpson", "origin": "infobox", "detail": "grandfather"}
+{"source": "character:maggie-simpson", "relation": "relative", "target": "character:mona-simpson", "origin": "infobox", "detail": "grandmother; deceased"}
+{"source": "character:maggie-simpson", "relation": "relative", "target": "character:clancy-bouvier", "origin": "infobox", "detail": "grandfather; deceased"}
+{"source": "character:maggie-simpson", "relation": "relative", "target": "character:jacqueline-bouvier", "origin": "infobox", "detail": "grandmother"}
+{"source": "character:maggie-simpson", "relation": "relative", "target": "character:patty-bouvier", "origin": "infobox", "detail": "aunt"}
+{"source": "character:maggie-simpson", "relation": "relative", "target": "character:herbert-powell", "origin": "infobox", "detail": "half-uncle"}
+{"source": "character:maggie-simpson", "relation": "lives_at", "target": "place:742-evergreen-terrace-springfield", "origin": "infobox"}
+{"source": "character:ms-albright", "relation": "debut_in", "target": "episode:the-telltale-head", "origin": "table"}
+{"source": "character:jasper-beardly", "relation": "debut_in", "target": "episode:homer-s-odyssey", "origin": "table"}
+{"source": "character:benjamin-doug-and-gary", "relation": "debut_in", "target": "episode:homer-goes-to-college", "origin": "table"}
+{"source": "character:bill-and-marty", "relation": "debut_in", "target": "episode:bart-vs-thanksgiving", "origin": "table"}
+{"source": "character:blinky", "relation": "debut_in", "target": "episode:two-cars-in-every-garage-and-three-eyes-on-every-fish", "origin": "table"}
+{"source": "character:blue-haired-lawyer", "relation": "debut_in", "target": "episode:bart-gets-hit-by-a-car", "origin": "table"}
+{"source": "character:wendell-borton", "relation": "debut_in", "target": "episode:homer-s-odyssey", "origin": "table"}
+{"source": "character:clancy-bouvier", "relation": "debut_in", "target": "episode:the-way-we-was", "origin": "table"}
+{"source": "character:jacqueline-bouvier", "relation": "debut_in", "target": "episode:bart-vs-thanksgiving", "origin": "table"}
+{"source": "character:patty-bouvier", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:selma-bouvier", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:selma-bouvier", "relation": "occupation", "target": "occupation:civil-servants-dmv", "origin": "infobox"}
+{"source": "character:selma-bouvier", "relation": "father", "target": "character:clancy-bouvier", "origin": "infobox", "detail": "father"}
+{"source": "character:selma-bouvier", "relation": "mother", "target": "character:jacqueline-bouvier", "origin": "infobox", "detail": "mother"}
+{"source": "character:selma-bouvier", "relation": "relative", "target": "character:marge-simpson", "origin": "infobox", "detail": "sister"}
+{"source": "character:selma-bouvier", "relation": "spouse", "target": "character:robert-terwilliger-sideshow-bob", "origin": "infobox"}
+{"source": "character:selma-bouvier", "relation": "spouse", "target": "character:lionel-hutz", "origin": "infobox"}
+{"source": "character:selma-bouvier", "relation": "spouse", "target": "character:grampa-simpson", "origin": "infobox"}
+{"source": "character:selma-bouvier", "relation": "spouse", "target": "character:troy-mcclure", "origin": "infobox"}
+{"source": "character:selma-bouvier", "relation": "spouse", "target": "character:disco-stu", "origin": "infobox"}
+{"source": "character:selma-bouvier", "relation": "spouse", "target": "character:fat-tony", "origin": "infobox"}
+{"source": "character:selma-bouvier", "relation": "relative", "target": "character:bart-simpson", "origin": "infobox", "detail": "nephew"}
+{"source": "character:selma-bouvier", "relation": "relative", "target": "character:lisa-simpson", "origin": "infobox", "detail": "niece"}
+{"source": "character:selma-bouvier", "relation": "relative", "target": "character:maggie-simpson", "origin": "infobox", "detail": "niece"}
+{"source": "character:kent-brockman", "relation": "debut_in", "target": "episode:krusty-gets-busted", "origin": "table"}
+{"source": "character:kent-brockman", "relation": "occupation", "target": "occupation:news-anchor", "origin": "infobox"}
+{"source": "character:bumblebee-man", "relation": "debut_in", "target": "episode:itchy-scratchy-the-movie", "origin": "table"}
+{"source": "character:charles-montgomery-burns", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:charles-montgomery-burns", "relation": "occupation", "target": "occupation:owner-of-the-springfield-nuclear-power-plant", "origin": "infobox"}
+{"source": "character:capital-city-goofball", "relation": "debut_in", "target": "episode:dancin-homer", "origin": "table"}
+{"source": "character:carl-carlson", "relation": "debut_in", "target": "episode:homer-s-night-out", "origin": "table"}
+{"source": "character:crazy-cat-lady", "relation": "debut_in", "target": "episode:girly-edition", "origin": "table"}
+{"source": "character:gary-chalmers", "relation": "debut_in", "target": "episode:whacking-day", "origin": "table"}
+{"source": "character:charlie", "relation": "debut_in", "target": "episode:life-on-the-fast-lane", "origin": "table"}
+{"source": "character:chase-pyro", "relation": "debut_in", "target": "episode:a-milhouse-divided", "origin": "table"}
+{"source": "character:scott-christian", "relation": "debut_in", "target": "episode:krusty-gets-busted", "origin": "table"}
+{"source": "character:lewis-clark", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:comic-book-guy", "relation": "debut_in", "target": "episode:three-men-and-a-comic-book", "origin": "table"}
+{"source": "character:comic-book-guy", "relation": "occupation", "target": "occupation:proprietor-of-the-android-s-dungeon-baseball-card-shop", "origin": "infobox"}
+{"source": "character:mr-costington", "relation": "debut_in", "target": "episode:trash-of-the-titans", "origin": "table"}
+{"source": "character:database", "relation": "debut_in", "target": "episode:bart-s-comet", "origin": "table"}
+{"source": "character:disco-stu", "relation": "debut_in", "target": "episode:two-bad-neighbors", "origin": "table"}
+{"source": "character:dolph", "relation": "debut_in", "target": "episode:the-telltale-head", "origin": "table"}
+{"source": "character:lunchlady-dora", "relation": "debut_in", "target": "episode:lisa-s-pony", "origin": "table"}
+{"source": "character:duffman", "relation": "debut_in", "target": "episode:the-city-of-new-york-vs-homer-simpson", "origin": "table"}
+{"source": "character:duffman", "relation": "occupation", "target": "occupation:pitchman-for-duff-breweries", "origin": "infobox"}
+{"source": "character:eddie-and-lou", "relation": "debut_in", "target": "episode:there-s-no-disgrace-like-home", "origin": "table"}
+{"source": "character:fat-tony", "relation": "debut_in", "target": "episode:bart-the-murderer", "origin": "table"}
+{"source": "character:fat-tony", "relation": "occupation", "target": "occupation:legitimate-businessman", "origin": "infobox"}
+{"source": "character:fat-tony", "relation": "relative", "target": "character:selma-bouvier", "origin": "infobox", "detail": "goomar, separated"}
+{"source": "character:maude-flanders", "relation": "debut_in", "target": "episode:dead-putting-society", "origin": "table"}
+{"source": "character:ned-flanders", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:ned-flanders", "relation": "occupation", "target": "occupation:pharmaceutical-company-clerk-owner-of-the-leftorium-fourth-grade-teacher-at-springfield-elementary-school", "origin": "infobox"}
+{"source": "character:ned-flanders", "relation": "child", "target": "character:rod-flanders", "origin": "infobox"}
+{"source": "character:ned-flanders", "relation": "child", "target": "character:todd-flanders", "origin": "infobox"}
+{"source": "character:rod-flanders", "relation": "debut_in", "target": "episode:the-call-of-the-simpsons", "origin": "table"}
+{"source": "character:todd-flanders", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:frankie-the-squealer", "relation": "debut_in", "target": "episode:insane-clown-poppy", "origin": "table"}
+{"source": "character:professor-jonathan-frink", "relation": "debut_in", "target": "episode:old-money", "origin": "table"}
+{"source": "character:professor-jonathan-frink", "relation": "occupation", "target": "occupation:scientist-professor", "origin": "infobox"}
+{"source": "character:alice-glick", "relation": "debut_in", "target": "episode:three-men-and-a-comic-book", "origin": "table"}
+{"source": "character:god", "relation": "debut_in", "target": "episode:bart-gets-hit-by-a-car", "origin": "table"}
+{"source": "character:barney-gumble", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:barney-gumble", "relation": "occupation", "target": "occupation:barney-s-bowl-a-rama-helicopter-pilot-snowplow-driver-astronaut-military-service", "origin": "infobox"}
+{"source": "character:gil-gunderson", "relation": "debut_in", "target": "episode:realty-bites", "origin": "table"}
+{"source": "character:the-happy-little-elves", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:herman-hermann", "relation": "debut_in", "target": "episode:bart-the-general", "origin": "table"}
+{"source": "character:bernice-hibbert", "relation": "debut_in", "target": "episode:bart-s-dog-gets-an", "origin": "table"}
+{"source": "character:dr-julius-hibbert", "relation": "debut_in", "target": "episode:bart-the-daredevil", "origin": "table"}
+{"source": "character:dr-julius-hibbert", "relation": "occupation", "target": "occupation:doctor-at-springfield-general-hospital", "origin": "infobox"}
+{"source": "character:dr-julius-hibbert", "relation": "occupation", "target": "occupation:owner-at-m-d-family-practice", "origin": "infobox"}
+{"source": "character:dr-julius-hibbert", "relation": "relative", "target": "character:bleeding-gums-murphy", "origin": "infobox", "detail": "brother, implied"}
+{"source": "character:dr-julius-hibbert", "relation": "spouse", "target": "character:bernice-hibbert", "origin": "infobox", "detail": "wife"}
+{"source": "character:elizabeth-hoover", "relation": "debut_in", "target": "episode:brush-with-greatness", "origin": "table"}
+{"source": "character:lionel-hutz", "relation": "debut_in", "target": "episode:bart-gets-hit-by-a-car", "origin": "table"}
+{"source": "character:lionel-hutz", "relation": "occupation", "target": "occupation:lawyer", "origin": "infobox"}
+{"source": "character:lionel-hutz", "relation": "occupation", "target": "occupation:shoe-repair-expert", "origin": "infobox"}
+{"source": "character:lionel-hutz", "relation": "occupation", "target": "occupation:real-estate-broker", "origin": "infobox"}
+{"source": "character:lionel-hutz", "relation": "lives_at", "target": "place:springfield", "origin": "infobox"}
+{"source": "character:itchy-scratchy", "relation": "debut_in", "target": "episode:the-bart-simpson-show", "origin": "table"}
+{"source": "character:snake-jailbird", "relation": "debut_in", "target": "episode:the-war-of-the-simpsons", "origin": "table"}
+{"source": "character:jimbo-jones", "relation": "debut_in", "target": "episode:the-telltale-head", "origin": "table"}
+{"source": "character:kang-and-kodos", "relation": "debut_in", "target": "episode:treehouse-of-horror", "origin": "table"}
+{"source": "character:kang-and-kodos", "relation": "occupation", "target": "occupation:plotting-galactic-conquest-and-trying-to-understand-human-culture", "origin": "infobox"}
+{"source": "character:kang-and-kodos", "relation": "child", "target": "character:maggie-simpson", "origin": "infobox", "detail": "Kang"}
+{"source": "character:princess-kashmir", "relation": "debut_in", "target": "episode:homer-s-night-out", "origin": "table"}
+{"source": "character:edna-krabappel", "relation": "debut_in", "target": "episode:bart-the-genius", "origin": "table"}
+{"source": "character:edna-krabappel", "relation": "occupation", "target": "occupation:fourth-grade-teacher-at-springfield-elementary-school", "origin": "infobox"}
+{"source": "character:edna-krabappel", "relation": "spouse", "target": "character:ned-flanders", "origin": "infobox", "detail": "husband"}
+{"source": "character:rabbi-hyman-krustofsky", "relation": "debut_in", "target": "episode:like-father-like-clown", "origin": "table"}
+{"source": "character:krusty-the-clown", "relation": "debut_in", "target": "episode:the-krusty-the-clown-show", "origin": "table"}
+{"source": "character:krusty-the-clown", "relation": "occupation", "target": "occupation:television-clown", "origin": "infobox"}
+{"source": "character:cookie-kwan", "relation": "debut_in", "target": "episode:realty-bites", "origin": "table"}
+{"source": "character:dewey-largo", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:legs-and-louie", "relation": "debut_in", "target": "episode:bart-the-murderer", "origin": "table"}
+{"source": "character:leopold", "relation": "debut_in", "target": "episode:sweet-seymour-skinner-s-baadasssss-song", "origin": "table"}
+{"source": "character:lenny-leonard", "relation": "debut_in", "target": "episode:life-on-the-fast-lane", "origin": "table"}
+{"source": "character:leprechaun", "relation": "debut_in", "target": "episode:this-little-wiggy", "origin": "table"}
+{"source": "character:helen-lovejoy", "relation": "debut_in", "target": "episode:life-on-the-fast-lane", "origin": "table"}
+{"source": "character:reverend-timothy-lovejoy", "relation": "debut_in", "target": "episode:the-telltale-head", "origin": "table"}
+{"source": "character:reverend-timothy-lovejoy", "relation": "occupation", "target": "occupation:minister-of-the-first-church-of-springfield", "origin": "infobox"}
+{"source": "character:reverend-timothy-lovejoy", "relation": "spouse", "target": "character:helen-lovejoy", "origin": "infobox", "detail": "wife"}
+{"source": "character:lurleen-lumpkin", "relation": "debut_in", "target": "episode:colonel-homer", "origin": "table"}
+{"source": "character:otto-mann", "relation": "debut_in", "target": "episode:homer-s-odyssey", "origin": "table"}
+{"source": "character:captain-horatio-mccallister", "relation": "debut_in", "target": "episode:new-kid-on-the-block", "origin": "table"}
+{"source": "character:roger-meyers-jr", "relation": "debut_in", "target": "episode:itchy-scratchy-marge", "origin": "table"}
+{"source": "character:troy-mcclure", "relation": "debut_in", "target": "episode:homer-vs-lisa-and-the-8th-commandment", "origin": "table"}
+{"source": "character:troy-mcclure", "relation": "occupation", "target": "occupation:actor-television-presenter", "origin": "infobox"}
+{"source": "character:troy-mcclure", "relation": "spouse", "target": "character:patty-and-selma-bouvier", "origin": "infobox", "detail": "ex-wife"}
+{"source": "character:troy-mcclure", "relation": "relative", "target": "character:marge-simpson", "origin": "infobox", "detail": "Sister-in-law"}
+{"source": "character:troy-mcclure", "relation": "relative", "target": "character:patty-bouvier", "origin": "infobox", "detail": "Sister-in-law"}
+{"source": "character:troy-mcclure", "relation": "relative", "target": "character:homer-simpson", "origin": "infobox", "detail": "Brother-in-law"}
+{"source": "character:troy-mcclure", "relation": "relative", "target": "character:bart-simpson", "origin": "infobox", "detail": "Nephew"}
+{"source": "character:troy-mcclure", "relation": "relative", "target": "character:lisa-simpson", "origin": "infobox", "detail": "Niece"}
+{"source": "character:troy-mcclure", "relation": "relative", "target": "character:maggie-simpson", "origin": "infobox", "detail": "Niece"}
+{"source": "character:hans-moleman", "relation": "debut_in", "target": "episode:principal-charming", "origin": "table"}
+{"source": "character:dr-marvin-monroe", "relation": "debut_in", "target": "episode:there-s-no-disgrace-like-home", "origin": "table"}
+{"source": "character:eddie-muntz", "relation": "debut_in", "target": "episode:brother-from-the-same-planet", "origin": "table"}
+{"source": "character:mrs-muntz", "relation": "debut_in", "target": "episode:tis-the-fifteenth-season", "origin": "table"}
+{"source": "character:nelson-muntz", "relation": "debut_in", "target": "episode:bart-the-general", "origin": "table"}
+{"source": "character:nelson-muntz", "relation": "occupation", "target": "occupation:student-at-springfield-elementary-school", "origin": "infobox"}
+{"source": "character:nelson-muntz", "relation": "father", "target": "character:eddie-muntz", "origin": "infobox", "detail": "father"}
+{"source": "character:captain-lance-murdock", "relation": "debut_in", "target": "episode:bart-the-daredevil", "origin": "table"}
+{"source": "character:bleeding-gums-murphy", "relation": "debut_in", "target": "episode:moaning-lisa", "origin": "table"}
+{"source": "character:lindsey-naegle", "relation": "debut_in", "target": "episode:the-itchy-scratchy-poochie-show", "origin": "table"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "debut_in", "target": "episode:the-telltale-head", "origin": "table"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "occupation", "target": "occupation:owner-operator-of-the-kwik-e-mart", "origin": "infobox"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "occupation", "target": "occupation:chief-of-springfield-volunteer-fire-department", "origin": "infobox"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "occupation", "target": "occupation:computer-scientist", "origin": "infobox"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "relative", "target": "character:sanjay-nahasapeemapetilon", "origin": "infobox", "detail": "brother"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "spouse", "target": "character:manjula-nahasapeemapetilon", "origin": "infobox"}
+{"source": "character:manjula-nahasapeemapetilon", "relation": "debut_in", "target": "episode:much-apu-about-nothing", "origin": "table"}
+{"source": "character:sanjay-nahasapeemapetilon", "relation": "debut_in", "target": "episode:homer-vs-lisa-and-the-8th-commandment", "origin": "table"}
+{"source": "character:jake", "relation": "debut_in", "target": "episode:simpson-and-delilah", "origin": "table"}
+{"source": "character:old-jewish-man", "relation": "debut_in", "target": "episode:krusty-gets-kancelled", "origin": "table"}
+{"source": "character:herbert-powell", "relation": "debut_in", "target": "episode:oh-brother-where-art-thou", "origin": "table"}
+{"source": "character:janey-powell", "relation": "debut_in", "target": "episode:moaning-lisa", "origin": "table"}
+{"source": "character:ruth-powers", "relation": "debut_in", "target": "episode:new-kid-on-the-block", "origin": "table"}
+{"source": "character:gareth-prince", "relation": "debut_in", "target": "episode:bart-the-genius", "origin": "table"}
+{"source": "character:gloria-prince", "relation": "debut_in", "target": "episode:bart-the-genius", "origin": "table"}
+{"source": "character:martin-prince", "relation": "debut_in", "target": "episode:bart-the-genius", "origin": "table"}
+{"source": "character:loren-pryor", "relation": "debut_in", "target": "episode:bart-the-genius", "origin": "table"}
+{"source": "character:arnie-pye", "relation": "debut_in", "target": "episode:homer-alone", "origin": "table"}
+{"source": "character:martha-quimby", "relation": "debut_in", "target": "episode:bart-gets-famous", "origin": "table"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "debut_in", "target": "episode:the-call-of-the-simpsons", "origin": "table"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "occupation", "target": "occupation:mayor-of-springfield", "origin": "infobox"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "spouse", "target": "character:martha-quimby", "origin": "infobox"}
+{"source": "character:radioactive-man", "relation": "debut_in", "target": "episode:three-men-and-a-comic-book", "origin": "table"}
+{"source": "character:the-rich-texan", "relation": "debut_in", "target": "episode:pringfield-or-how-i-learned-to-stop-worrying-and-love-legalized-gambling", "origin": "table"}
+{"source": "character:richard", "relation": "debut_in", "target": "episode:bart-the-genius", "origin": "table"}
+{"source": "character:luigi-risotto", "relation": "debut_in", "target": "episode:sweet-seymour-skinner-s-baadasssss-song", "origin": "table"}
+{"source": "character:dr-nick-riviera", "relation": "debut_in", "target": "episode:bart-gets-hit-by-a-car", "origin": "table"}
+{"source": "character:santa-s-little-helper", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:sherri-and-terri", "relation": "debut_in", "target": "episode:homer-s-odyssey", "origin": "table"}
+{"source": "character:dave-shutton", "relation": "debut_in", "target": "episode:two-cars-in-every-garage-and-three-eyes-on-every-fish", "origin": "table"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "debut_in", "target": "episode:the-telltale-head", "origin": "table"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "occupation", "target": "occupation:former-television-personality", "origin": "infobox"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "occupation", "target": "occupation:former-mayor", "origin": "infobox"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "occupation", "target": "occupation:criminal", "origin": "infobox"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "spouse", "target": "character:selma-bouvier", "origin": "infobox", "detail": "ex-wife"}
+{"source": "character:sideshow-mel", "relation": "debut_in", "target": "episode:itchy-scratchy-marge", "origin": "table"}
+{"source": "character:grampa-simpson", "relation": "debut_in", "target": "episode:grandpa-and-the-kids", "origin": "table"}
+{"source": "character:grampa-simpson", "relation": "occupation", "target": "occupation:retired-farmer", "origin": "infobox"}
+{"source": "character:grampa-simpson", "relation": "occupation", "target": "occupation:retired-salesperson", "origin": "infobox"}
+{"source": "character:grampa-simpson", "relation": "occupation", "target": "occupation:world-war-ii-veteran", "origin": "infobox"}
+{"source": "character:grampa-simpson", "relation": "occupation", "target": "occupation:retired-professional-wrestler", "origin": "infobox"}
+{"source": "character:grampa-simpson", "relation": "spouse", "target": "character:mona-simpson", "origin": "infobox", "detail": "divorced; deceased"}
+{"source": "character:grampa-simpson", "relation": "spouse", "target": "character:patty-bouvier", "origin": "infobox", "detail": "divorced"}
+{"source": "character:grampa-simpson", "relation": "child", "target": "character:homer-simpson", "origin": "infobox", "detail": "with Mona"}
+{"source": "character:grampa-simpson", "relation": "relative", "target": "character:bart-simpson", "origin": "infobox", "detail": "grandson"}
+{"source": "character:grampa-simpson", "relation": "relative", "target": "character:lisa-simpson", "origin": "infobox", "detail": "granddaughter"}
+{"source": "character:grampa-simpson", "relation": "relative", "target": "character:maggie-simpson", "origin": "infobox", "detail": "granddaughter"}
+{"source": "character:grampa-simpson", "relation": "relative", "target": "character:marge-simpson", "origin": "infobox", "detail": "daughter-in-law"}
+{"source": "character:grampa-simpson", "relation": "lives_at", "target": "place:springfield-retirement-castle-springfield-united-states", "origin": "infobox"}
+{"source": "character:mona-simpson", "relation": "debut_in", "target": "episode:oh-brother-where-art-thou", "origin": "table"}
+{"source": "character:agnes-skinner", "relation": "debut_in", "target": "episode:the-crepes-of-wrath", "origin": "table"}
+{"source": "character:seymour-skinner", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:seymour-skinner", "relation": "occupation", "target": "occupation:principal-of-springfield-elementary-school", "origin": "infobox"}
+{"source": "character:seymour-skinner", "relation": "mother", "target": "character:agnes-skinner", "origin": "infobox", "detail": "mother"}
+{"source": "character:waylon-smithers", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:waylon-smithers", "relation": "occupation", "target": "occupation:consummate-executive-and-personal-assistant-to-mr-burns-at-the-springfield-nuclear-power-plant", "origin": "infobox"}
+{"source": "character:snowball-ii", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:roy-snyder", "relation": "debut_in", "target": "episode:krusty-gets-busted", "origin": "table"}
+{"source": "character:jebediah-springfield", "relation": "debut_in", "target": "episode:the-telltale-head", "origin": "table"}
+{"source": "character:cletus-spuckler", "relation": "debut_in", "target": "episode:bart-gets-an-elephant", "origin": "table"}
+{"source": "character:brandine-spuckler", "relation": "debut_in", "target": "episode:scenes-from-the-class-struggle-in-springfield", "origin": "table"}
+{"source": "character:squeaky-voiced-teen", "relation": "debut_in", "target": "episode:dog-of-death", "origin": "table"}
+{"source": "character:moe-szyslak", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:moe-szyslak", "relation": "occupation", "target": "occupation:bartender", "origin": "infobox"}
+{"source": "character:drederick-tatum", "relation": "debut_in", "target": "episode:homer-vs-lisa-and-the-8th-commandment", "origin": "table"}
+{"source": "character:allison-taylor", "relation": "debut_in", "target": "episode:lisa-s-rival", "origin": "table"}
+{"source": "character:mr-teeny", "relation": "debut_in", "target": "episode:like-father-like-clown", "origin": "table"}
+{"source": "character:johnny-tightlips", "relation": "debut_in", "target": "episode:insane-clown-poppy", "origin": "table"}
+{"source": "character:kirk-van-houten", "relation": "debut_in", "target": "episode:bart-s-friend-falls-in-love", "origin": "table"}
+{"source": "character:luann-van-houten", "relation": "debut_in", "target": "episode:homer-defined", "origin": "table"}
+{"source": "character:milhouse-van-houten", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:milhouse-van-houten", "relation": "occupation", "target": "occupation:student-at-springfield-elementary-school", "origin": "infobox"}
+{"source": "character:milhouse-van-houten", "relation": "father", "target": "character:kirk-van-houten", "origin": "infobox", "detail": "father"}
+{"source": "character:milhouse-van-houten", "relation": "mother", "target": "character:luann-van-houten", "origin": "infobox", "detail": "mother"}
+{"source": "character:police-chief-clancy-wiggum", "relation": "debut_in", "target": "episode:homer-s-odyssey", "origin": "table"}
+{"source": "character:police-chief-clancy-wiggum", "relation": "occupation", "target": "occupation:police-chief-of-springfield", "origin": "infobox"}
+{"source": "character:police-chief-clancy-wiggum", "relation": "spouse", "target": "character:sarah-wiggum", "origin": "infobox"}
+{"source": "character:police-chief-clancy-wiggum", "relation": "child", "target": "character:ralph-wiggum", "origin": "infobox", "detail": "son"}
+{"source": "character:ralph-wiggum", "relation": "debut_in", "target": "episode:simpsons-roasting-on-an-open-fire", "origin": "table"}
+{"source": "character:ralph-wiggum", "relation": "occupation", "target": "occupation:student-at-springfield-elementary-school", "origin": "infobox"}
+{"source": "character:ralph-wiggum", "relation": "occupation", "target": "occupation:future-police-chief-of-springfield", "origin": "infobox"}
+{"source": "character:ralph-wiggum", "relation": "father", "target": "character:police-chief-clancy-wiggum", "origin": "infobox", "detail": "father"}
+{"source": "character:ralph-wiggum", "relation": "mother", "target": "character:sarah-wiggum", "origin": "infobox", "detail": "mother"}
+{"source": "character:sarah-wiggum", "relation": "debut_in", "target": "episode:duffless", "origin": "table"}
+{"source": "character:groundskeeper-willie", "relation": "debut_in", "target": "episode:principal-charming", "origin": "table"}
+{"source": "character:groundskeeper-willie", "relation": "occupation", "target": "occupation:groundskeeper-janitor-at-springfield-elementary-school", "origin": "infobox"}
+{"source": "character:raphael", "relation": "debut_in", "target": "episode:the-way-we-was", "origin": "table"}
+{"source": "character:rainier-wolfcastle-mcbain", "relation": "debut_in", "target": "episode:the-way-we-was", "origin": "table"}
+{"source": "character:the-yes-guy", "relation": "debut_in", "target": "episode:mayored-to-the-mob", "origin": "table"}
+{"source": "character:artie-ziff", "relation": "debut_in", "target": "episode:the-way-we-was", "origin": "table"}
+{"source": "character:ter-z-rker", "relation": "debut_in", "target": "episode:treehouse-of-horror-iv", "origin": "table"}
+{"source": "character:kearney-zzyzwicz", "relation": "debut_in", "target": "episode:the-telltale-head", "origin": "table"}
+{"source": "character:homer-simpson", "relation": "mentions", "target": "character:krusty-the-clown", "origin": "link"}
+{"source": "character:homer-simpson", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:homer-simpson", "relation": "mentions", "target": "character:grampa-simpson", "origin": "link"}
+{"source": "character:homer-simpson", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:marge-simpson", "relation": "mentions", "target": "character:artie-ziff", "origin": "link"}
+{"source": "character:marge-simpson", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:bart-simpson", "relation": "mentions", "target": "character:milhouse-van-houten", "origin": "link"}
+{"source": "character:bart-simpson", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:bart-simpson", "relation": "mentions", "target": "character:krusty-the-clown", "origin": "link"}
+{"source": "character:bart-simpson", "relation": "mentions", "target": "character:radioactive-man", "origin": "link"}
+{"source": "character:bart-simpson", "relation": "mentions", "target": "character:edna-krabappel", "origin": "link"}
+{"source": "character:bart-simpson", "relation": "mentions", "target": "character:fat-tony", "origin": "link"}
+{"source": "character:bart-simpson", "relation": "mentions", "target": "character:moe-szyslak", "origin": "link"}
+{"source": "character:bart-simpson", "relation": "mentions", "target": "character:luann-van-houten", "origin": "link"}
+{"source": "character:bart-simpson", "relation": "mentions", "target": "character:robert-terwilliger-sideshow-bob", "origin": "link"}
+{"source": "character:lisa-simpson", "relation": "mentions", "target": "character:bleeding-gums-murphy", "origin": "link"}
+{"source": "character:lisa-simpson", "relation": "mentions", "target": "character:ralph-wiggum", "origin": "link"}
+{"source": "character:lisa-simpson", "relation": "mentions", "target": "character:nelson-muntz", "origin": "link"}
+{"source": "character:lisa-simpson", "relation": "mentions", "target": "character:milhouse-van-houten", "origin": "link"}
+{"source": "character:lisa-simpson", "relation": "mentions", "target": "character:ned-flanders", "origin": "link"}
+{"source": "character:maggie-simpson", "relation": "mentions", "target": "character:kang-and-kodos", "origin": "link"}
+{"source": "character:maggie-simpson", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:clancy-bouvier", "relation": "mentions", "target": "character:artie-ziff", "origin": "link"}
+{"source": "character:clancy-bouvier", "relation": "mentions", "target": "character:patty-and-selma-bouvier", "origin": "link"}
+{"source": "character:jacqueline-bouvier", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:jacqueline-bouvier", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:artie-ziff", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:otto-mann", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:waylon-smithers", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:edna-krabappel", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:apu-nahasapeemapetilon", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:hans-moleman", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:moe-szyslak", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:barney-gumble", "origin": "link"}
+{"source": "character:selma-bouvier", "relation": "mentions", "target": "character:groundskeeper-willie", "origin": "link"}
+{"source": "character:kent-brockman", "relation": "mentions", "target": "character:reverend-timothy-lovejoy", "origin": "link"}
+{"source": "character:kent-brockman", "relation": "mentions", "target": "character:arnie-pye", "origin": "link"}
+{"source": "character:kent-brockman", "relation": "mentions", "target": "character:ned-flanders", "origin": "link"}
+{"source": "character:charles-montgomery-burns", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:charles-montgomery-burns", "relation": "mentions", "target": "character:waylon-smithers", "origin": "link"}
+{"source": "character:charles-montgomery-burns", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:charles-montgomery-burns", "relation": "mentions", "target": "character:mayor-diamond-joe-quimby", "origin": "link"}
+{"source": "character:charles-montgomery-burns", "relation": "mentions", "target": "character:maggie-simpson", "origin": "link"}
+{"source": "character:charles-montgomery-burns", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:comic-book-guy", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:comic-book-guy", "relation": "mentions", "target": "character:agnes-skinner", "origin": "link"}
+{"source": "character:comic-book-guy", "relation": "mentions", "target": "character:edna-krabappel", "origin": "link"}
+{"source": "character:comic-book-guy", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:comic-book-guy", "relation": "mentions", "target": "character:milhouse-van-houten", "origin": "link"}
+{"source": "character:comic-book-guy", "relation": "mentions", "target": "character:kent-brockman", "origin": "link"}
+{"source": "character:comic-book-guy", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:comic-book-guy", "relation": "mentions", "target": "character:ned-flanders", "origin": "link"}
+{"source": "character:fat-tony", "relation": "mentions", "target": "character:legs-and-louie", "origin": "link"}
+{"source": "character:fat-tony", "relation": "mentions", "target": "character:johnny-tightlips", "origin": "link"}
+{"source": "character:fat-tony", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:fat-tony", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:fat-tony", "relation": "mentions", "target": "character:mayor-diamond-joe-quimby", "origin": "link"}
+{"source": "character:fat-tony", "relation": "mentions", "target": "character:maggie-simpson", "origin": "link"}
+{"source": "character:fat-tony", "relation": "mentions", "target": "character:kent-brockman", "origin": "link"}
+{"source": "character:fat-tony", "relation": "mentions", "target": "character:drederick-tatum", "origin": "link"}
+{"source": "character:ned-flanders", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:ned-flanders", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:ned-flanders", "relation": "mentions", "target": "character:reverend-timothy-lovejoy", "origin": "link"}
+{"source": "character:ned-flanders", "relation": "mentions", "target": "character:maude-flanders", "origin": "link"}
+{"source": "character:ned-flanders", "relation": "mentions", "target": "character:edna-krabappel", "origin": "link"}
+{"source": "character:professor-jonathan-frink", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:professor-jonathan-frink", "relation": "mentions", "target": "character:grampa-simpson", "origin": "link"}
+{"source": "character:barney-gumble", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:barney-gumble", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:barney-gumble", "relation": "mentions", "target": "character:apu-nahasapeemapetilon", "origin": "link"}
+{"source": "character:barney-gumble", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:barney-gumble", "relation": "mentions", "target": "character:police-chief-clancy-wiggum", "origin": "link"}
+{"source": "character:barney-gumble", "relation": "mentions", "target": "character:jebediah-springfield", "origin": "link"}
+{"source": "character:dr-julius-hibbert", "relation": "mentions", "target": "character:maggie-simpson", "origin": "link"}
+{"source": "character:dr-julius-hibbert", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:dr-julius-hibbert", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:dr-julius-hibbert", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:dr-julius-hibbert", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:dr-julius-hibbert", "relation": "mentions", "target": "character:police-chief-clancy-wiggum", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:dr-nick-riviera", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:blue-haired-lawyer", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:patty-and-selma-bouvier", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:mayor-diamond-joe-quimby", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:krusty-the-clown", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:robert-terwilliger-sideshow-bob", "origin": "link"}
+{"source": "character:lionel-hutz", "relation": "mentions", "target": "character:ned-flanders", "origin": "link"}
+{"source": "character:kang-and-kodos", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:kang-and-kodos", "relation": "mentions", "target": "character:moe-szyslak", "origin": "link"}
+{"source": "character:kang-and-kodos", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:police-chief-clancy-wiggum", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:martin-prince", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:nelson-muntz", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:patty-bouvier", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:robert-terwilliger-sideshow-bob", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:moe-szyslak", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:comic-book-guy", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:krusty-the-clown", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:cletus-spuckler", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:edna-krabappel", "relation": "mentions", "target": "character:maude-flanders", "origin": "link"}
+{"source": "character:krusty-the-clown", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:krusty-the-clown", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:krusty-the-clown", "relation": "mentions", "target": "character:robert-terwilliger-sideshow-bob", "origin": "link"}
+{"source": "character:krusty-the-clown", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:krusty-the-clown", "relation": "mentions", "target": "character:sideshow-mel", "origin": "link"}
+{"source": "character:reverend-timothy-lovejoy", "relation": "mentions", "target": "character:ned-flanders", "origin": "link"}
+{"source": "character:reverend-timothy-lovejoy", "relation": "mentions", "target": "character:maude-flanders", "origin": "link"}
+{"source": "character:reverend-timothy-lovejoy", "relation": "mentions", "target": "character:apu-nahasapeemapetilon", "origin": "link"}
+{"source": "character:reverend-timothy-lovejoy", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:reverend-timothy-lovejoy", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:troy-mcclure", "relation": "mentions", "target": "character:selma-bouvier", "origin": "link"}
+{"source": "character:troy-mcclure", "relation": "mentions", "target": "character:lionel-hutz", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:milhouse-van-houten", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:martin-prince", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:ter-z-rker", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:robert-terwilliger-sideshow-bob", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:jimbo-jones", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:apu-nahasapeemapetilon", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:kearney-zzyzwicz", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:sherri-and-terri", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:moe-szyslak", "origin": "link"}
+{"source": "character:nelson-muntz", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "mentions", "target": "character:mayor-diamond-joe-quimby", "origin": "link"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "mentions", "target": "character:barney-gumble", "origin": "link"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:apu-nahasapeemapetilon", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:fat-tony", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:police-chief-clancy-wiggum", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:robert-terwilliger-sideshow-bob", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:professor-jonathan-frink", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:comic-book-guy", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:lindsey-naegle", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:dr-julius-hibbert", "origin": "link"}
+{"source": "character:mayor-diamond-joe-quimby", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:santa-s-little-helper", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:santa-s-little-helper", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:santa-s-little-helper", "relation": "mentions", "target": "character:duffman", "origin": "link"}
+{"source": "character:santa-s-little-helper", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:santa-s-little-helper", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:santa-s-little-helper", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:santa-s-little-helper", "relation": "mentions", "target": "character:eddie-and-lou", "origin": "link"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "mentions", "target": "character:krusty-the-clown", "origin": "link"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "mentions", "target": "character:patty-and-selma-bouvier", "origin": "link"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "mentions", "target": "character:waylon-smithers", "origin": "link"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "mentions", "target": "character:reverend-timothy-lovejoy", "origin": "link"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:robert-terwilliger-sideshow-bob", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:grampa-simpson", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:grampa-simpson", "relation": "mentions", "target": "character:barney-gumble", "origin": "link"}
+{"source": "character:grampa-simpson", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:seymour-skinner", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:seymour-skinner", "relation": "mentions", "target": "character:ned-flanders", "origin": "link"}
+{"source": "character:seymour-skinner", "relation": "mentions", "target": "character:patty-and-selma-bouvier", "origin": "link"}
+{"source": "character:seymour-skinner", "relation": "mentions", "target": "character:edna-krabappel", "origin": "link"}
+{"source": "character:seymour-skinner", "relation": "mentions", "target": "character:police-chief-clancy-wiggum", "origin": "link"}
+{"source": "character:seymour-skinner", "relation": "mentions", "target": "character:groundskeeper-willie", "origin": "link"}
+{"source": "character:waylon-smithers", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:waylon-smithers", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:moe-szyslak", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:moe-szyslak", "relation": "mentions", "target": "character:barney-gumble", "origin": "link"}
+{"source": "character:moe-szyslak", "relation": "mentions", "target": "character:carl-carlson", "origin": "link"}
+{"source": "character:moe-szyslak", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:moe-szyslak", "relation": "mentions", "target": "character:lenny-leonard", "origin": "link"}
+{"source": "character:moe-szyslak", "relation": "mentions", "target": "character:marge-simpson", "origin": "link"}
+{"source": "character:moe-szyslak", "relation": "mentions", "target": "character:edna-krabappel", "origin": "link"}
+{"source": "character:moe-szyslak", "relation": "mentions", "target": "character:maude-flanders", "origin": "link"}
+{"source": "character:moe-szyslak", "relation": "mentions", "target": "character:radioactive-man", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:edna-krabappel", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:nelson-muntz", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:jimbo-jones", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:kearney-zzyzwicz", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:radioactive-man", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:milhouse-van-houten", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:ralph-wiggum", "relation": "mentions", "target": "character:robert-terwilliger-sideshow-bob", "origin": "link"}
+{"source": "character:ralph-wiggum", "relation": "mentions", "target": "character:troy-mcclure", "origin": "link"}
+{"source": "character:ralph-wiggum", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:groundskeeper-willie", "relation": "mentions", "target": "character:seymour-skinner", "origin": "link"}
+{"source": "character:groundskeeper-willie", "relation": "mentions", "target": "character:bart-simpson", "origin": "link"}
+{"source": "character:groundskeeper-willie", "relation": "mentions", "target": "character:lisa-simpson", "origin": "link"}
+{"source": "character:groundskeeper-willie", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:patty-and-selma-bouvier", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}
+{"source": "character:selma-s-husbands", "relation": "mentions", "target": "character:robert-terwilliger-sideshow-bob", "origin": "link"}
+{"source": "character:selma-s-husbands", "relation": "mentions", "target": "character:lionel-hutz", "origin": "link"}
+{"source": "character:selma-s-husbands", "relation": "mentions", "target": "character:troy-mcclure", "origin": "link"}
+{"source": "character:selma-s-husbands", "relation": "mentions", "target": "character:disco-stu", "origin": "link"}
+{"source": "character:selma-s-husbands", "relation": "mentions", "target": "character:grampa-simpson", "origin": "link"}
+{"source": "character:selma-s-husbands", "relation": "mentions", "target": "character:fat-tony", "origin": "link"}
+{"source": "character:dogs", "relation": "mentions", "target": "character:santa-s-little-helper", "origin": "link"}
+{"source": "character:dogs", "relation": "mentions", "target": "character:dr-julius-hibbert", "origin": "link"}
+{"source": "character:dogs", "relation": "mentions", "target": "character:charles-montgomery-burns", "origin": "link"}
+{"source": "character:cats", "relation": "mentions", "target": "character:homer-simpson", "origin": "link"}

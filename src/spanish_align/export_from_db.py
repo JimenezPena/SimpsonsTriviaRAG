@@ -117,7 +117,7 @@ def main() -> None:
     embeddings: dict[str, list[float]] = {}
     with CHUNKS_EN.open("w", encoding="utf-8") as out:
         for _id, doc, meta, emb in records:
-            if meta.get("kind") == "synopsis":   # plot paragraphs: not script
+            if meta.get("kind") in ("synopsis", "wiki"):   # Wikipedia: not script
                 continue
             kaggle_id = int(meta["episode_id"])
             code = codes.get(kaggle_id, {})

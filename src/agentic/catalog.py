@@ -86,7 +86,7 @@ def load_indexed_from_chroma(db_path):
             "JOIN embedding_metadata s ON s.id = e.id AND s.key = 'season' "
             "JOIN embedding_metadata t ON t.id = e.id AND t.key = 'episode_title' "
             "WHERE NOT EXISTS (SELECT 1 FROM embedding_metadata k WHERE k.id = e.id "
-            "AND k.key = 'kind' AND k.string_value = 'synopsis')").fetchall()
+            "AND k.key = 'kind' AND k.string_value IN ('synopsis', 'wiki'))").fetchall()
     finally:
         con.close()
     out = {}

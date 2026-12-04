@@ -322,7 +322,13 @@
           const src = body.querySelector(".sources");
           data.sources.forEach((s) => {
             const det = document.createElement("details");
-            if (s.kind === "synopsis") {
+            if (s.kind === "wiki") {
+              det.className = "wiki";
+              det.innerHTML = `
+                <summary>📖 Wikipedia — ${esc(s.character)}: ${esc(s.section)} (${t("distance")} ${s.distance}) → ${t("sent")}</summary>
+                <p>${esc(s.text)}</p>
+                <div><a href="${esc(s.wiki_url)}" target="_blank" rel="noopener">${t("readOn")}</a> · <a href="${esc(s.license.url)}" target="_blank" rel="noopener">${esc(s.license.name)}</a></div>`;
+            } else if (s.kind === "synopsis") {
               det.className = "wiki"; det.open = true;
               const episode = s.scope === "episode";
               const where = !episode && s.n_parts > 1 ? ` (${t("partOf")} ${s.part} ${t("ofN")} ${s.n_parts})` : "";

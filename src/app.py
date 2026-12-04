@@ -319,7 +319,14 @@ def api_ask():
                         if lang == "es" else "Nothing found for that question.",
                         "sources": []})
 
-    best = agentic_policy.best_distance(results)
+    try:        # Wikipedia articles that match at least as well as the script
+        wiki = tg.wiki_for_question(get_store(), question, results[0][1])
+    except Exception as e:
+        wiki = []
+        print(f"[ask] wiki lookup failed: {e}", flush=True)
+
+    # a close article counts as a close match: the router is not needed then
+    best = agentic_policy.best_distance(results + wiki)
     # season-restricted searches have a different distance distribution: skip the policy
     if ROUTER_ON and season is None and agentic_policy.reaches_router(best, lang, ROUTER_DIST):
         try:
@@ -348,11 +355,14 @@ def api_ask():
         context = (f"[Plot summary (Wikipedia), season {plot['season']}, "
                    f"\"{plot['title']}\"]\n" + "\n\n".join(plot["paragraphs"])
                    + "\n\n---\n\n" + context)
+    if wiki:
+        context = tg.wiki_context(wiki) + "\n\n---\n\n" + context
+    system = tg.ANSWER_SYSTEM + (tg.WIKI_NOTE if wiki else "")
     reply_in = "Spanish (castellano)" if lang == "es" else "English"
     prompt = (f"Context:\n\n{context}\n\nQuestion: {question}\n\n"
               f"Write the answer in {reply_in}.")
     try:
-        answer = tg.ask_llm(prompt, system=tg.ANSWER_SYSTEM)
+        answer = tg.ask_llm(prompt, system=system)
     except RuntimeError as e:
         return jsonify({"error": str(e)}), 502
 
@@ -362,6 +372,7 @@ def api_ask():
         info["rank"] = i
         info["sent_to_llm"] = i <= tg.TOP_K
         sources.append(info)
+    sources = [tg.wiki_info(d, s) for d, s in wiki] + sources
     if plot:       # shown first and labelled: it is the Wikipedia plot, not the script
         sources.insert(0, {**plot, "kind": "synopsis", "sent_to_llm": True,
                            "text": "\n\n".join(plot["paragraphs"])})

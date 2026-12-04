@@ -1,0 +1,137 @@
+{"character": "Homer Simpson", "label": "Family", "value": "Abraham Simpson (father)"}
+{"character": "Homer Simpson", "label": "Family", "value": "Herb Powell (paternal half-brother)"}
+{"character": "Homer Simpson", "label": "Family", "value": "Abbey (paternal half-sister)"}
+{"character": "Homer Simpson", "label": "Spouses", "value": "Marge Bouvier"}
+{"character": "Homer Simpson", "label": "Spouses", "value": "Amber Simpson (bigamous ex-wife)"}
+{"character": "Homer Simpson", "label": "Children", "value": "Various others (as sperm donor)"}
+{"character": "Homer Simpson", "label": "Relatives", "value": "Orville Simpson (grandfather; deceased)"}
+{"character": "Homer Simpson", "label": "Relatives", "value": "Yuma Simpson (grandmother; deceased)"}
+{"character": "Homer Simpson", "label": "Relatives", "value": "Cyrus Simpson (uncle)"}
+{"character": "Homer Simpson", "label": "Relatives", "value": "Tyrone Simpson (uncle)"}
+{"character": "Homer Simpson", "label": "Relatives", "value": "Chet Simpson (uncle)"}
+{"character": "Homer Simpson", "label": "Relatives", "value": "Hortense Simpson (aunt)"}
+{"character": "Marge Simpson", "label": "Relatives", "value": "Eunice Bouvier (half-great-aunt)"}
+{"character": "Marge Simpson", "label": "Relatives", "value": "Beatrice Bouvier (aunt)"}
+{"character": "Marge Simpson", "label": "Relatives", "value": "Gladys Gurney (aunt, deceased)"}
+{"character": "Marge Simpson", "label": "Relatives", "value": "Lou Gurney (uncle, deceased)"}
+{"character": "Marge Simpson", "label": "Relatives", "value": "Ling Bouvier (adoptive niece)"}
+{"character": "Bart Simpson", "label": "Relatives", "value": "Abbey (half-aunt)"}
+{"character": "Lisa Simpson", "label": "Relatives", "value": "Abbey (half-aunt)"}
+{"character": "Maggie Simpson", "label": "Relatives", "value": "Abbey (half-aunt)"}
+{"character": "Selma Bouvier", "label": "Children", "value": "Selma only:"}
+{"character": "Selma Bouvier", "label": "Children", "value": "Ling Bouvier (adopted)"}
+{"character": "Selma Bouvier", "label": "Relatives", "value": "Eunice Bouvier (half-great-aunt)"}
+{"character": "Selma Bouvier", "label": "Relatives", "value": "Beatrice Bouvier (aunt)"}
+{"character": "Selma Bouvier", "label": "Relatives", "value": "Gladys Gurney (aunt)"}
+{"character": "Selma Bouvier", "label": "Relatives", "value": "Lou Gurney (uncle)"}
+{"character": "Kent Brockman", "label": "Family", "value": "Unnamed sister"}
+{"character": "Kent Brockman", "label": "Spouse", "value": "Stephanie (wife)"}
+{"character": "Kent Brockman", "label": "Children", "value": "Unnamed adult daughter"}
+{"character": "Kent Brockman", "label": "Children", "value": "Brittany (daughter)"}
+{"character": "Kent Brockman", "label": "Relatives", "value": "Unnamed nephew"}
+{"character": "Charles Montgomery Burns", "label": "Family", "value": "Clifford Burns (father)"}
+{"character": "Charles Montgomery Burns", "label": "Family", "value": "Daphne Charles (mother)"}
+{"character": "Charles Montgomery Burns", "label": "Family", "value": "George Burns (brother)"}
+{"character": "Charles Montgomery Burns", "label": "Family", "value": "Colonel Wainwright Montgomery Burns (paternal grandfather; adoptive father)"}
+{"character": "Charles Montgomery Burns", "label": "Spouse", "value": "Persephone Odair (ex-wife)"}
+{"character": "Charles Montgomery Burns", "label": "Children", "value": "Larry Burns (son)"}
+{"character": "Charles Montgomery Burns", "label": "Relatives", "value": "Evelyn Burns (paternal grandmother)"}
+{"character": "Charles Montgomery Burns", "label": "Relatives", "value": "Doreena Burns (paternal aunt)"}
+{"character": "Charles Montgomery Burns", "label": "Relatives", "value": "Jean-Claude Charles (maternal grandfather)"}
+{"character": "Charles Montgomery Burns", "label": "Relatives", "value": "Ophelia Charles (maternal grandmother)"}
+{"character": "Comic Book Guy", "label": "Spouse", "value": "Kumiko Albertson (née Nakamura) (wife)"}
+{"character": "Comic Book Guy", "label": "Relatives", "value": "Postage Stamp Fellow (father)"}
+{"character": "Comic Book Guy", "label": "Relatives", "value": "Comic Book Gay (cousin)"}
+{"character": "Comic Book Guy", "label": "Relatives", "value": "Graphic Novel Kid (cousin)"}
+{"character": "Duffman", "label": "Children", "value": "Dufflad (son)"}
+{"character": "Duffman", "label": "Children", "value": "Amber (daughter)"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Fat Tony:"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Anna Maria D'Amico (wife, deceased)"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Michael D'Amico (son)"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Fit Tony (cousin)"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Sandra (cousin-in-law)"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Fit-Fat Tony:"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Sandra (wife)"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Fat Tony (cousin)"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Michael D'Amico (first cousin once removed)"}
+{"character": "Fat Tony", "label": "Relatives", "value": "Anna Maria D'Amico (cousin-in-law, deceased)"}
+{"character": "Ned Flanders", "label": "Family", "value": "Nedward Flanders, Sr. (father)"}
+{"character": "Ned Flanders", "label": "Family", "value": "Nediana Flanders (sister)"}
+{"character": "Professor Jonathan Frink", "label": "Family", "value": "John Frink Sr. (father)"}
+{"character": "Professor Jonathan Frink", "label": "Children", "value": "John Frink III (son)"}
+{"character": "Barney Gumble", "label": "Family", "value": "Arnie Gumble (deceased father)"}
+{"character": "Barney Gumble", "label": "Family", "value": "Mrs. Gumble (mother)"}
+{"character": "Barney Gumble", "label": "Family", "value": "Al Gumble (uncle)"}
+{"character": "Dr. Julius Hibbert", "label": "Children", "value": "JJ Hibbert (son)"}
+{"character": "Dr. Julius Hibbert", "label": "Children", "value": "Two unnamed sons"}
+{"character": "Dr. Julius Hibbert", "label": "Children", "value": "Two unnamed daughters"}
+{"character": "Dr. Julius Hibbert", "label": "Relatives", "value": "Chester Dupree (brother-in-law)"}
+{"character": "Edna Krabappel", "label": "Spouses", "value": "Ken Krabappel (ex-husband)"}
+{"character": "Edna Krabappel", "label": "Relatives", "value": "Rod and Todd (stepsons)"}
+{"character": "Edna Krabappel", "label": "Relatives", "value": "Nedward Flanders, Sr. (father-in-law)"}
+{"character": "Edna Krabappel", "label": "Relatives", "value": "Mona Flanders (mother-in-law)"}
+{"character": "Krusty the Clown", "label": "Family", "value": "Rachel Krustofsky (mother)"}
+{"character": "Krusty the Clown", "label": "Family", "value": "Hyman Krustofsky (father)"}
+{"character": "Krusty the Clown", "label": "Children", "value": "Sophie Krustofsky (daughter)"}
+{"character": "Reverend Timothy Lovejoy", "label": "Children", "value": "Jessica Lovejoy (daughter)"}
+{"character": "Nelson Muntz", "label": "Family", "value": "Beverly Muntz (mother)"}
+{"character": "Nelson Muntz", "label": "Family", "value": "Judge Muntz (grandfather)"}
+{"character": "Apu Nahasapeemapetilon", "label": "Family", "value": "Tikku (brother, deceased)"}
+{"character": "Apu Nahasapeemapetilon", "label": "Family", "value": "Vijay (cousin)"}
+{"character": "Apu Nahasapeemapetilon", "label": "Children", "value": "The Nahasapeemapetilon octuplets"}
+{"character": "Apu Nahasapeemapetilon", "label": "Relatives", "value": "Pahusacheta (niece)"}
+{"character": "Apu Nahasapeemapetilon", "label": "Relatives", "value": "Jamshed (nephew)"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Family", "value": "Joe Quimby Sr. (father)"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Family", "value": "Rose Quimby (mother)"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Family", "value": "Clovis Quimby (brother)"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Spouses", "value": "Beatrice Bouvier"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Children", "value": "Shirley (daughter)"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Children", "value": "Joe Quimby III (son)"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Children", "value": "2 unnamed sons"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Children", "value": "1 unnamed daughter"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Relatives", "value": "Freddy Quimby (nephew)"}
+{"character": "Mayor \"Diamond\" Joe Quimby", "label": "Relatives", "value": "Robert F. Quimby (unspecified)"}
+{"character": "Santa's Little Helper", "label": "Family", "value": "The Simpsons (owner)"}
+{"character": "Santa's Little Helper", "label": "Family", "value": "She Biscuit (mother)"}
+{"character": "Santa's Little Helper", "label": "Children", "value": "25 puppies (first litter)"}
+{"character": "Santa's Little Helper", "label": "Children", "value": "8 puppies (second litter)"}
+{"character": "Robert Terwilliger/Sideshow Bob", "label": "Family", "value": "Dr. Robert Terwilliger Sr. (father)"}
+{"character": "Robert Terwilliger/Sideshow Bob", "label": "Family", "value": "Dame Judith Underdunk (mother)"}
+{"character": "Robert Terwilliger/Sideshow Bob", "label": "Family", "value": "Cecil Terwilliger (brother)"}
+{"character": "Robert Terwilliger/Sideshow Bob", "label": "Spouses", "value": "Francesca (ex-wife)"}
+{"character": "Robert Terwilliger/Sideshow Bob", "label": "Spouses", "value": "Tasha (wife)"}
+{"character": "Robert Terwilliger/Sideshow Bob", "label": "Children", "value": "Gino"}
+{"character": "Grampa Simpson", "label": "Family", "value": "Orville Simpson (father)"}
+{"character": "Grampa Simpson", "label": "Family", "value": "Yuma Hickman (mother)"}
+{"character": "Grampa Simpson", "label": "Family", "value": "Cyrus Simpson (brother)"}
+{"character": "Grampa Simpson", "label": "Family", "value": "Chet Simpson (brother)"}
+{"character": "Grampa Simpson", "label": "Family", "value": "Bill Simpson (brother)"}
+{"character": "Grampa Simpson", "label": "Spouses", "value": "Rita LaFleur (divorced)"}
+{"character": "Grampa Simpson", "label": "Spouses", "value": "Amber (divorced)"}
+{"character": "Grampa Simpson", "label": "Children", "value": "Herb Powell (with Gaby)"}
+{"character": "Grampa Simpson", "label": "Children", "value": "Abbey (with Edwina)"}
+{"character": "Grampa Simpson", "label": "Relatives", "value": "(See also Simpson family)"}
+{"character": "Seymour Skinner", "label": "Relatives", "value": "Sheldon Skinner (father)"}
+{"character": "Waylon Smithers", "label": "Family", "value": "Waylon Smithers Sr. (deceased father)"}
+{"character": "Waylon Smithers", "label": "Family", "value": "Mrs. Smithers (mother)"}
+{"character": "Moe Szyslak", "label": "Family", "value": "Morty Szyslak (father)"}
+{"character": "Moe Szyslak", "label": "Family", "value": "Minnie Szyslak (sister)"}
+{"character": "Moe Szyslak", "label": "Family", "value": "Marv Szyslak (brother)"}
+{"character": "Moe Szyslak", "label": "Family", "value": "Maya (fiancée)"}
+{"character": "Milhouse Van Houten", "label": "Relatives", "value": "Jeremy Van Houten (paternal grandfather)"}
+{"character": "Milhouse Van Houten", "label": "Relatives", "value": "Sophia \"Yiayia Sophia\" Mussolini (maternal grandmother)"}
+{"character": "Milhouse Van Houten", "label": "Relatives", "value": "Norbert \"Zack\" Van Houten (paternal uncle)"}
+{"character": "Milhouse Van Houten", "label": "Relatives", "value": "Bastardo Paulo (maternal uncle)"}
+{"character": "Milhouse Van Houten", "label": "Relatives", "value": "Annika Van Houten (paternal cousin)"}
+{"character": "Milhouse Van Houten", "label": "Relatives", "value": "Jillhouse Van Houten (paternal cousin)"}
+{"character": "Milhouse Van Houten", "label": "Relatives", "value": "Eustace Van Houten (paternal great-great-grandfather)"}
+{"character": "Milhouse Van Houten", "label": "Relatives", "value": "Milford Van Houten and Eliza Simpson (great-great-great-great-great-grandparents)"}
+{"character": "Milhouse Van Houten", "label": "Relatives", "value": "Simpson family"}
+{"character": "Police Chief Clancy Wiggum", "label": "Family", "value": "Iggy Wiggum (father)"}
+{"character": "Police Chief Clancy Wiggum", "label": "Family", "value": "Mark (cousin)"}
+{"character": "Police Chief Clancy Wiggum", "label": "Family", "value": "Unnamed brother"}
+{"character": "Ralph Wiggum", "label": "Family", "value": "Iggy Wiggum (grandfather)"}
+{"character": "Groundskeeper Willie", "label": "Family", "value": "Mr. MacDougal (father)"}
+{"character": "Groundskeeper Willie", "label": "Family", "value": "Mrs. MacDougal (mother)"}
+{"character": "Groundskeeper Willie", "label": "Family", "value": "Gravedigger Billy (cousin)"}
+{"character": "Groundskeeper Willie", "label": "Family", "value": "Ben (uncle)"}

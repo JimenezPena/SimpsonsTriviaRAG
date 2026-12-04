@@ -38,6 +38,7 @@ def make_app(monkeypatch, distance, llm_replies, router="on", extra_env=None):
     tg.load_vector_store = lambda: object()
     tg.retrieve = lambda store, q, season, k=3: [(Doc(), distance), (Doc(), distance + 0.05)]
     tg.plot_for_question = lambda *a, **k: None
+    tg.wiki_for_question = lambda *a, **k: []
     tg.ask_llm = ask_llm
     monkeypatch.setitem(sys.modules, "trivia_gen", tg)
     monkeypatch.setenv("ROUTER", router)
