@@ -1,4 +1,4 @@
 {
-  "include": [],
-  "exclude": []
+  "include": ["Patty y Selma Bouvier","Itchy and Scratchy","Bola de nieve"],
+  "exclude": ["Realty Bites", "Matt Groening", "Maximum Homerdrive","Maximum Homerdrive (debut in 'Maximum Homerdrive', season 10)","Matt Groening (debut on 1980-04-25)","Realty Bites (debut in 'The War Of The Simpsons', season 2)" ]
 }

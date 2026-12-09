@@ -46,8 +46,8 @@ PLOT_HEADINGS = ("plot", "synopsis", "premise", "summary", "plot summary")
 # API access
 # --------------------------------------------------------------------------
 
-def _api(params: dict, retries: int = 4) -> dict:
-    url = API + "?" + urllib.parse.urlencode(
+def _api(params: dict, retries: int = 4, api: str = API) -> dict:
+    url = api + "?" + urllib.parse.urlencode(
         {**params, "format": "json", "formatversion": 2})
     for attempt in range(1, retries + 1):
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})

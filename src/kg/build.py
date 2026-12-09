@@ -57,6 +57,18 @@ def relation_of(label: str, detail: str) -> str:
     return "relative"
 
 
+def find_characters(nodes: list[dict], query: str) -> list[dict]:
+    """Characters called exactly `query`; if none, those with it as a whole
+    word of the name, else as a substring ('homer' -> 'Homer Simpson')."""
+    people = [n for n in nodes if n["type"] == "character"]
+    q = slug(query)
+    if not q:
+        return []
+    exact = [n for n in people if slug(n["name"]) == q]
+    whole = [n for n in people if f"-{q}-" in f"-{slug(n['name'])}-"]
+    return exact or whole or [n for n in people if q in slug(n["name"])]
+
+
 def build(chars: dict) -> tuple[list[dict], list[dict], list[dict]]:
     nodes, edges, unresolved = {}, {}, []
     index = Index(chars)
@@ -123,10 +135,18 @@ def main() -> None:
     print(f"{len(nodes)} nodes, {len(edges)} edges, {len(unresolved)} unresolved -> {OUT}/")
     if args.show:
         names = {n["id"]: n["name"] for n in nodes}
-        me = {i for i, n in names.items() if n.lower() == args.show.lower()}
-        for e in edges:
-            if e["source"] in me and e["relation"] != "mentions":
-                print(f"  {e['relation']:<11} {names[e['target']]}  {e.get('detail', '')}")
+        found = find_characters(nodes, args.show)
+        if not found:
+            print(f"no character matches {args.show!r}")
+        elif len(found) > 8:
+            print(f"{len(found)} characters match {args.show!r}, be more precise: "
+                  + ", ".join(n["name"] for n in found))
+            return
+        for n in found:
+            print(f"\n{n['name']}")
+            for e in edges:
+                if e["source"] == n["id"] and e["relation"] != "mentions":
+                    print(f"  {e['relation']:<11} {names[e['target']]}  {e.get('detail', '')}")
 
 
 if __name__ == "__main__":

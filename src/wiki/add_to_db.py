@@ -15,13 +15,16 @@ from spanish_align.config import CACHE_DIR, EMBED_BATCH_LIMIT
 
 from .build_characters import OUT
 
+DOC_FILES = ("docs.jsonl", "docs_es.jsonl")      # English and Spanish articles
+
 KIND = "wiki"
 EMBEDDING_CACHE = CACHE_DIR / "embeddings.json"
 BATCH = 200
 
 
 def metadata(d: dict) -> dict:
-    return {"kind": KIND, "character": d["character"], "character_id": d["character_id"],
+    return {"kind": KIND, "lang": d.get("lang", "en"),
+            "character": d["character"], "character_id": d["character_id"],
             "section": d["section"], "wiki_url": d["wiki_url"],
             "source": "Wikipedia (CC BY-SA 4.0)"}
 
@@ -40,7 +43,13 @@ def main() -> None:
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
 
-    docs = [json.loads(l) for l in (OUT / "docs.jsonl").read_text(encoding="utf-8").splitlines() if l]
+    docs = []
+    for name in DOC_FILES:
+        if (OUT / name).exists():
+            found = [json.loads(l) for l in
+                     (OUT / name).read_text(encoding="utf-8").splitlines() if l]
+            print(f"{name}: {len(found)} documents")
+            docs += found
     if not docs:
         raise SystemExit("no documents: run wiki.build_characters first")
     texts = [d["embed_text"] for d in docs]
@@ -49,7 +58,8 @@ def main() -> None:
     cache = _load_embedding_cache(EMBEDDING_CACHE)
     todo = {t for t in texts if _cache_key(t, "RETRIEVAL_DOCUMENT") not in cache}
     print(f"{len(docs)} documents; {len(todo)} texts to embed "
-          f"(~{-(-len(todo) // EMBED_BATCH_LIMIT)} batched requests)")
+          f"(~{-(-len(todo) // EMBED_BATCH_LIMIT)} HTTP calls; the quota probably "
+          "counts every text)")
     if args.dry_run:
         return
     if not (Path(args.db) / "chroma.sqlite3").exists():

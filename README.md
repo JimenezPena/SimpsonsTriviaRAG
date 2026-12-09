@@ -295,6 +295,13 @@ PYTHONPATH=src python -m wiki.add_to_db                        # embeds and writ
 
 Then publish the DB (`db.tar.gz` to the `latest-db` release) **after** deploying this code: older code would treat the new documents as script chunks. The quiz and the script retrieval ignore them; free-form Q&A adds the paragraphs that match at least as well as the script (`WIKI_MARGIN` in `trivia_gen.py`). Text © Wikipedia contributors, CC BY-SA 4.0.
 
+**Spanish articles.** The Spanish Wikipedia has more dedicated character pages. Run it after the English build; the season cut follows the English decision through the interlanguage link and otherwise reads the first appearance in the article. Check `data/wiki/report_es.md`. `add_to_db` embeds both languages.
+
+```bash
+PYTHONPATH=src python -m wiki.build_spanish --max-pages 5
+PYTHONPATH=src python -m wiki.build_spanish
+```
+
 ### Knowledge graph (skeleton)
 
 ```bash

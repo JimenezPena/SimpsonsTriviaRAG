@@ -1,6 +1,7 @@
 """What gets in: content up to the last indexed season, about the fiction only."""
 import datetime as dt
 import re
+from typing import Callable, NamedTuple
 
 from spanish_align.fetch_synopses import _norm
 
@@ -29,14 +30,16 @@ PRODUCTION = re.compile(
 _PARENS = re.compile(r"\s*\(((?:[^()]|\([^()]*\))*)\)")
 
 
-def strip_production_parens(text: str) -> str:
+def strip_production_parens(text: str, production: re.Pattern | None = None) -> str:
     """'(nee Gurney, voiced by Julie Kavner)' -> '(nee Gurney)': an aside about
     the cast must not take the whole sentence with it. Within each ';' part,
     everything from the comma clause that matches PRODUCTION on is removed."""
+    production = production or PRODUCTION
+
     def clean(m):
         parts = []
         for part in m.group(1).split(";"):
-            hit = PRODUCTION.search(part)
+            hit = production.search(part)
             if hit:
                 part = part[:max(part.rfind(",", 0, hit.start()), 0)]
             if part.strip():
@@ -96,39 +99,53 @@ def late_reference(ref: str, eps: Episodes) -> bool:
 
 
 def split_sentences(text: str) -> list[str]:
-    protected = re.sub(r"\b(Mr|Mrs|Ms|Dr|Jr|Sr|St|Lt|Sgt|Prof|Rev|vs|L|J)\.", "\\1\x00", text)
-    parts = re.split(r'(?:(?<=[.!?])|(?<=[.!?]"))\s+(?=[A-Z"(\'])', protected)
+    protected = re.sub(r"\b(Mr|Mrs|Ms|Dr|Jr|Sr|Sra|Srta|Dra|St|Lt|Sgt|Prof|Rev|vs|L|J)\.", "\\1\x00", text)
+    parts = re.split(r'(?:(?<=[.!?])|(?<=[.!?]["»]))\s+(?=[A-ZÁÉÍÓÚÑ¿¡«"(\'])', protected)
     return [p.replace("\x00", ".").strip() for p in parts if p.strip()]
 
 
-def filter_paragraph(par: dict, eps: Episodes) -> tuple[str, list[tuple[str, str]]]:
+class Rules(NamedTuple):
+    """The language-dependent part of the filters."""
+    skip: re.Pattern            # section headings left out
+    production: re.Pattern      # sentences about the making of the show
+    late: Callable              # (text, eps) -> reason or None
+    late_ref: Callable          # (footnote, eps) -> bool
+    show: str                   # name of the show as footnotes write it
+
+
+EN = Rules(SKIP_SECTION, PRODUCTION, late_reason, late_reference, "The Simpsons")
+
+
+def filter_paragraph(par: dict, eps: Episodes,
+                     rules: Rules = EN) -> tuple[str, list[tuple[str, str]]]:
     """(kept text, [(reason, dropped sentence)]). A paragraph whose episode
     citations are all later ones is dropped whole."""
-    cited = [r for r in par.get("refs", []) if '"' in r and "The Simpsons" in r]
-    if cited and all(late_reference(r, eps) for r in cited):
+    cited = [r for r in par.get("refs", []) if '"' in r and rules.show in r]
+    if cited and all(rules.late_ref(r, eps) for r in cited):
         return "", [("cites only later episodes", par["text"])]
     kept, dropped = [], []
-    for s in split_sentences(strip_production_parens(par["text"])):
-        late = late_reason(s, eps)
+    for s in split_sentences(strip_production_parens(par["text"], rules.production)):
+        late = rules.late(s, eps)
         if late:
             dropped.append((f"later: {late}", s))
-        elif PRODUCTION.search(s):
+        elif rules.production.search(s):
             dropped.append(("production", s))
         else:
             kept.append(s)
     return " ".join(kept), dropped
 
 
-def filter_sections(secs: list[dict], eps: Episodes) -> tuple[list[dict], list]:
+def filter_sections(secs: list[dict], eps: Episodes,
+                    rules: Rules = EN) -> tuple[list[dict], list]:
     out, dropped = [], []
     for sec in secs:
-        if any(SKIP_SECTION.search(h) for h in sec["path"]):
+        if any(rules.skip.search(h) for h in sec["path"]):
             continue
-        if sec["path"] and late_reason(" ".join(sec["path"]), eps):
+        if sec["path"] and rules.late(" ".join(sec["path"]), eps):
             continue
         texts = []
         for par in sec["paragraphs"]:
-            text, gone = filter_paragraph(par, eps)
+            text, gone = filter_paragraph(par, eps, rules)
             dropped += gone
             if len(text.split()) >= 4:
                 texts.append(text)

@@ -290,6 +290,8 @@ def main() -> None:
         json.dumps(b.chars, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "docs.jsonl").write_text(
         "".join(json.dumps(d, ensure_ascii=False) + "\n" for d in docs), encoding="utf-8")
+    (OUT / "excluded.json").write_text(
+        json.dumps([n for n, _ in b.excluded], ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "report.md").write_text(b.report(docs), encoding="utf-8")
     with_page = sum(bool(c["infobox"]) for c in b.chars.values())
     print(f"\n{len(rows)} rows in the table | {len(b.chars)} characters included "
