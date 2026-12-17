@@ -39,6 +39,7 @@ def make_app(monkeypatch, distance, llm_replies, router="on", extra_env=None):
     tg.retrieve = lambda store, q, season, k=3: [(Doc(), distance), (Doc(), distance + 0.05)]
     tg.plot_for_question = lambda *a, **k: None
     tg.wiki_for_question = lambda *a, **k: []
+    tg.clip_for_chunk = lambda *a, **k: None
     tg.ask_llm = ask_llm
     monkeypatch.setitem(sys.modules, "trivia_gen", tg)
     monkeypatch.setenv("ROUTER", router)
@@ -143,3 +144,27 @@ def test_gated_metadata_question_reuses_decision(monkeypatch):
                           [route_json("metadata", tool="count_episodes", args={"season": 10})])
     code, out = ask(app, "¿cuántos episodios tiene la temporada 10?")
     assert out["route"]["route"] == "metadata" and len(calls) == 1
+
+
+def test_script_sources_carry_their_clip(monkeypatch):
+    app, _ = make_app(monkeypatch, 0.45, ["RAG answer"])
+    seen = []
+    app.tg.clip_for_chunk = lambda season, title, a, b, lang: (
+        seen.append(lang) or {"shortcode": "X", "ig_url": "u", "audio_lang": lang})
+    code, out = ask(app, "¿Qué dijo Homer?", lang="es")
+    assert code == 200 and seen == ["es", "es"]
+    assert all(s["clip"]["shortcode"] == "X" for s in out["sources"] if s["kind"] == "script")
+
+
+def test_quiz_receives_seen_clips_and_returns_clip_id(monkeypatch):
+    app, _ = make_app(monkeypatch, 0.45, [])
+    got = {}
+    entry = {"shortcode": "S", "ig_url": "u", "season": 1, "title": "T", "chunk_id": "x"}
+    app.tg.pick_quiz_chunk = lambda lang, seen: (got.update(seen=seen) or (entry, False))
+    app.tg.clip_prompt = lambda e, lang: "p"
+    app.tg.TRIVIA_ES_SYSTEM = "S"
+    app.tg.clip_id = lambda s: "id-" + s
+    app.tg.ask_llm = lambda *a, **k: "unparseable"
+    r = app.app.test_client().post("/api/trivia", json={"mode": "clips", "lang": "en",
+                                                         "seen": ["a", 3, "b"]})
+    assert got["seen"] == ["a", "b"] and r.status_code == 502

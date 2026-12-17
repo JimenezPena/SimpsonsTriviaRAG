@@ -214,7 +214,9 @@ def api_trivia():
         if lang not in (None, "es", "en"):
             return jsonify({"error": "lang must be 'es' or 'en'"}), 400
         try:
-            entry = tg.random_quiz_chunk(lang)
+            seen = (request.json or {}).get("seen")
+            seen = [s for s in seen if isinstance(s, str)][:1000] if isinstance(seen, list) else []
+            entry, cycle_reset = tg.pick_quiz_chunk(lang, seen)
         except LookupError as e:
             return jsonify({"error": str(e), "code": "no_clips"}), 404
         prompt = tg.clip_prompt(entry, lang)
@@ -236,6 +238,7 @@ def api_trivia():
                           "shortcode": entry["shortcode"]}
         return jsonify({
             "qid": qid, "source": source,
+            "clip_id": tg.clip_id(entry["shortcode"]), "cycle_reset": cycle_reset,
             "es": {"question": es["question"], "options": es["options"]},
             "en": {"question": en["question"], "options": en["options"]},
         })
@@ -371,6 +374,13 @@ def api_ask():
         info = chunk_info(doc, score)
         info["rank"] = i
         info["sent_to_llm"] = i <= tg.TOP_K
+        try:        # clip of this chunk, in the language of the question if there are two
+            info["clip"] = tg.clip_for_chunk(doc.metadata.get("season"),
+                                             doc.metadata.get("episode_title"),
+                                             doc.metadata.get("line_start"),
+                                             doc.metadata.get("line_end"), lang)
+        except Exception as e:
+            print(f"[ask] clip lookup failed: {e}", flush=True)
         sources.append(info)
     sources = [tg.wiki_info(d, s) for d, s in wiki] + sources
     if plot:       # shown first and labelled: it is the Wikipedia plot, not the script

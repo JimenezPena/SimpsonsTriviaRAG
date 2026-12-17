@@ -91,11 +91,11 @@
         --clip-max-width: 100%;
         --clip-height: 640px;
       }
-      #clipBox iframe {
+      #clipBox iframe, .sources iframe.clip {
         display: block;
-        width: var(--clip-width);
-        max-width: var(--clip-max-width);
-        height: var(--clip-height);
+        width: var(--clip-width, 100%);
+        max-width: var(--clip-max-width, 100%);
+        height: var(--clip-height, 640px);
         border: 0;
         margin: 12px auto 0;
       }
@@ -156,7 +156,7 @@
           generating: "Generando pregunta (LLM)…", retrieving: "Buscando fragmentos y pensando…",
           langChanged: "Has cambiado de idioma: los clips dependen del idioma, pulsa «Nueva pregunta».",
           correct: "🎉 ¡Correcto!", wrong: "😢 ¡Fallo!",
-          season: "T", watch: "Ver en Instagram",
+          season: "T", watch: "Ver en Instagram", audioEs: "clip con audio en castellano", audioEn: "clip con audio en inglés",
           distance: "distancia", sent: "enviado", notSent: "no enviado",
           wikiEpisode: "Wikipedia · sinopsis del episodio", wikiParagraph: "Wikipedia · párrafo de la sinopsis",
           partOf: "párrafo", ofN: "de", readOn: "Leer el artículo en Wikipedia",
@@ -174,7 +174,7 @@
           generating: "Generating question (LLM)…", retrieving: "Retrieving chunks and thinking…",
           langChanged: "Language changed: clips depend on the language, press “New question”.",
           correct: "🎉 Correct!", wrong: "😢 Wrong!",
-          season: "S", watch: "Watch on Instagram",
+          season: "S", watch: "Watch on Instagram", audioEs: "clip with Spanish audio", audioEn: "clip with English audio",
           distance: "distance", sent: "sent", notSent: "not sent",
           wikiEpisode: "Wikipedia · episode plot summary", wikiParagraph: "Wikipedia · plot summary paragraph",
           partOf: "paragraph", ofN: "of", readOn: "Read the article on Wikipedia",
@@ -234,6 +234,18 @@
         }
       };
 
+      // clips already shown, per audio language (so each one comes up once per round)
+      const seenKey = () => "seenClips_" + LANG;
+      let seenMemory = {};
+      function getSeen() {
+        try { return JSON.parse(localStorage.getItem(seenKey()) || "[]"); }
+        catch (e) { return seenMemory[LANG] || []; }
+      }
+      function setSeen(list) {
+        seenMemory[LANG] = list;
+        try { localStorage.setItem(seenKey(), JSON.stringify(list)); } catch (e) {}
+      }
+
       async function newQuestion() {
         const body = $("triviaBody");
         currentQ = null;
@@ -242,10 +254,11 @@
           const res = await fetch("/api/trivia", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ mode: "clips", lang: LANG }),
+            body: JSON.stringify({ mode: "clips", lang: LANG, seen: getSeen() }),
           });
           const data = await res.json();
           if (!res.ok) throw new Error(data.code === "no_clips" ? t("noClips") : (data.error || t("requestFailed")));
+          setSeen(data.cycle_reset ? [data.clip_id] : [...new Set([...getSeen(), data.clip_id])]);
           currentQ = data;
           renderTrivia(data);
         } catch (e) {
@@ -341,8 +354,20 @@
                 <div>${link}<a href="${esc(s.license.url)}" target="_blank" rel="noopener">${esc(s.license.name)}</a></div>`;
             } else {
               det.innerHTML = `
-                <summary>[${s.rank}] ${t("season")}${s.season} — “${s.title}” (${t("distance")} ${s.distance})${s.sent_to_llm ? " → " + t("sent") : " · " + t("notSent")}</summary>
+                <summary>[${s.rank}] ${t("season")}${s.season} — “${s.title}” (${t("distance")} ${s.distance})${s.sent_to_llm ? " · " + t("sent") : " · " + t("notSent")}${s.clip ? " 🎬" : ""}</summary>
                 <pre>${s.text}</pre>`;
+              if (s.clip) {      // the iframe is only created when the block is opened
+                const box = document.createElement("div");
+                det.appendChild(box);
+                det.addEventListener("toggle", () => {
+                  if (!det.open || box.firstChild) return;
+                  box.innerHTML = `
+                    <iframe class="clip" src="https://www.instagram.com/reel/${esc(s.clip.shortcode)}/embed"
+                            scrolling="no" allowtransparency="true"></iframe>
+                    <p class="hint">🎬 ${s.clip.audio_lang === "es" ? t("audioEs") : t("audioEn")} ·
+                    <a href="${esc(s.clip.ig_url)}" target="_blank" rel="noopener">${t("watch")}</a></p>`;
+                });
+              }
             }
             src.appendChild(det);
           });

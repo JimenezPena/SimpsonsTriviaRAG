@@ -22,6 +22,8 @@ import os
 import json
 import time
 import random
+import re
+import hashlib
 import sqlite3
 import argparse
 import urllib.request
@@ -248,9 +250,17 @@ def load_quiz_pool():
     return _quiz_pool
 
 
-def random_quiz_chunk(lang=None):
-    """Samples a random chunk WITH an aligned clip, from quiz_pool.json.
-    No vector DB involved: plain random choice over the pool.
+def clip_id(shortcode):
+    """Opaque id of a clip: lets the browser say which ones it has already
+    seen without learning the Instagram link before the answer is revealed."""
+    return hashlib.sha1(shortcode.encode("utf-8")).hexdigest()[:10]
+
+
+def pick_quiz_chunk(lang=None, seen=()):
+    """(entry, cycle_reset): a random clip of quiz_pool.json that is not in
+    `seen` (clip_id values). Uniform among the unseen ones; once all clips of
+    that language have been seen, uniform among all of them again and
+    cycle_reset is True (the browser then starts its list over).
     lang ('es' | 'en'): only clips whose audio is in that language."""
     pool = load_quiz_pool()
     if not pool:
@@ -259,7 +269,36 @@ def random_quiz_chunk(lang=None):
             if lang is None or v.get("audio_lang", "es") == lang]
     if not keys:
         raise LookupError(f"no clips with {lang} audio in quiz_pool.json")
-    return pool[random.choice(keys)]
+    seen = set(seen)
+    fresh = [k for k in keys if clip_id(pool[k]["shortcode"]) not in seen]
+    return pool[random.choice(fresh or keys)], not fresh
+
+
+def random_quiz_chunk(lang=None):
+    """Random clip without memory (see pick_quiz_chunk)."""
+    return pick_quiz_chunk(lang)[0]
+
+
+def clip_for_chunk(season, title, line_start, line_end, lang=None):
+    """Clip linked to a script chunk of the DB, or None. The pool identifies
+    a chunk by id 'S06E06_L217-228', the DB by season + title + lines, so the
+    match is on those. If the chunk has clips in both languages, the one with
+    audio in `lang` wins."""
+    try:
+        key = (int(season), str(title), int(line_start), int(line_end))
+    except (TypeError, ValueError):
+        return None
+    hits = []
+    for v in load_quiz_pool().values():
+        m = re.search(r"_L(\d+)-(\d+)$", v["chunk_id"])
+        if m and (int(v["season"]), v["title"], int(m[1]), int(m[2])) == key:
+            hits.append(v)
+    hits.sort(key=lambda v: v.get("audio_lang", "es") != lang)
+    if not hits:
+        return None
+    v = hits[0]
+    return {"shortcode": v["shortcode"], "ig_url": v["ig_url"],
+            "audio_lang": v.get("audio_lang", "es")}
     
 
 SYNOPSIS_KIND = "synopsis"     # metadata "kind" of the plot documents (add_synopses_to_db)
