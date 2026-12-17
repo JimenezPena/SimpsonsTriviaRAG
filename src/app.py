@@ -149,6 +149,23 @@ def parse_trivia_bilingual(out):
     parts = out.split("---")
     return parse(parts[0]), parse(parts[1] if len(parts) > 1 else "")
     
+# some script blocks of the context are followed by what their clip shows
+CLIP_NOTE = ("\nSome script blocks end with a description of what the clip of that scene "
+             "shows: you may use it for visual details (actions, places, gags).")
+
+
+def chunk_clip(doc, lang):
+    """Clip linked to a retrieved script chunk, in the language of the query if
+    there are two; None if it has none (or the lookup fails)."""
+    m = doc.metadata
+    try:
+        return tg.clip_for_chunk(m.get("season"), m.get("episode_title"),
+                                 m.get("line_start"), m.get("line_end"), lang)
+    except Exception as e:
+        print(f"[ask] clip lookup failed: {e}", flush=True)
+        return None
+
+
 def chunk_info(doc, score):
     m = doc.metadata
     return {
@@ -343,11 +360,14 @@ def api_ask():
         if routed:
             return jsonify(routed)
 
+    clips = [chunk_clip(doc, lang) for doc, _ in results]
     sent = results[:tg.TOP_K]
     context = "\n\n---\n\n".join(
         f"[Season {doc.metadata['season']}, \"{doc.metadata['episode_title']}\"]\n"
         f"{doc.page_content}"
-        for doc, score in sent
+        + (f"\n\n[What the clip of this scene shows]\n{clip['visual']}"
+           if clip and clip.get("visual") else "")
+        for (doc, score), clip in zip(sent, clips)
     )
     try:        # Wikipedia plot, only for questions about an episode as a whole
         plot = tg.plot_for_question(get_store(), question, season, results[0][1])
@@ -360,7 +380,8 @@ def api_ask():
                    + "\n\n---\n\n" + context)
     if wiki:
         context = tg.wiki_context(wiki) + "\n\n---\n\n" + context
-    system = tg.ANSWER_SYSTEM + (tg.WIKI_NOTE if wiki else "")
+    system = (tg.ANSWER_SYSTEM + (tg.WIKI_NOTE if wiki else "")
+              + (CLIP_NOTE if any(c and c.get("visual") for c in clips[:tg.TOP_K]) else ""))
     reply_in = "Spanish (castellano)" if lang == "es" else "English"
     prompt = (f"Context:\n\n{context}\n\nQuestion: {question}\n\n"
               f"Write the answer in {reply_in}.")
@@ -374,13 +395,7 @@ def api_ask():
         info = chunk_info(doc, score)
         info["rank"] = i
         info["sent_to_llm"] = i <= tg.TOP_K
-        try:        # clip of this chunk, in the language of the question if there are two
-            info["clip"] = tg.clip_for_chunk(doc.metadata.get("season"),
-                                             doc.metadata.get("episode_title"),
-                                             doc.metadata.get("line_start"),
-                                             doc.metadata.get("line_end"), lang)
-        except Exception as e:
-            print(f"[ask] clip lookup failed: {e}", flush=True)
+        info["clip"] = clips[i - 1]
         sources.append(info)
     sources = [tg.wiki_info(d, s) for d, s in wiki] + sources
     if plot:       # shown first and labelled: it is the Wikipedia plot, not the script

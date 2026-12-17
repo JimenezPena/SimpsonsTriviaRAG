@@ -298,7 +298,7 @@ def clip_for_chunk(season, title, line_start, line_end, lang=None):
         return None
     v = hits[0]
     return {"shortcode": v["shortcode"], "ig_url": v["ig_url"],
-            "audio_lang": v.get("audio_lang", "es")}
+            "audio_lang": v.get("audio_lang", "es"), "visual": v.get("visual")}
     
 
 SYNOPSIS_KIND = "synopsis"     # metadata "kind" of the plot documents (add_synopses_to_db)

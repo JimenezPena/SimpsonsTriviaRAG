@@ -147,13 +147,24 @@ def test_gated_metadata_question_reuses_decision(monkeypatch):
 
 
 def test_script_sources_carry_their_clip(monkeypatch):
-    app, _ = make_app(monkeypatch, 0.45, ["RAG answer"])
+    app, calls = make_app(monkeypatch, 0.45, ["RAG answer"])
     seen = []
     app.tg.clip_for_chunk = lambda season, title, a, b, lang: (
-        seen.append(lang) or {"shortcode": "X", "ig_url": "u", "audio_lang": lang})
+        seen.append(lang) or {"shortcode": "X", "ig_url": "u", "audio_lang": lang,
+                              "visual": "Homer drinks a beer."})
     code, out = ask(app, "¿Qué dijo Homer?", lang="es")
     assert code == 200 and seen == ["es", "es"]
     assert all(s["clip"]["shortcode"] == "X" for s in out["sources"] if s["kind"] == "script")
+    system, prompt = calls[0]       # the description reaches the LLM, only for sent chunks
+    assert prompt.count("Homer drinks a beer.") == 2 and "What the clip of this scene shows" in prompt
+    assert "description of what the clip" in system
+
+
+def test_no_clip_no_description_and_no_note(monkeypatch):
+    app, calls = make_app(monkeypatch, 0.45, ["RAG answer"])
+    code, out = ask(app, "¿Qué dijo Homer?")
+    assert code == 200 and "clip of this scene" not in calls[0][1]
+    assert "description of what the clip" not in calls[0][0]
 
 
 def test_quiz_receives_seen_clips_and_returns_clip_id(monkeypatch):

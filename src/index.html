@@ -156,7 +156,7 @@
           generating: "Generando pregunta (LLM)…", retrieving: "Buscando fragmentos y pensando…",
           langChanged: "Has cambiado de idioma: los clips dependen del idioma, pulsa «Nueva pregunta».",
           correct: "🎉 ¡Correcto!", wrong: "😢 ¡Fallo!",
-          season: "T", watch: "Ver en Instagram", audioEs: "clip con audio en castellano", audioEn: "clip con audio en inglés",
+          season: "T", watch: "Ver en Instagram", clipDesc: "Descripción del clip (en inglés):", audioEs: "clip con audio en castellano", audioEn: "clip con audio en inglés",
           distance: "distancia", sent: "enviado", notSent: "no enviado",
           wikiEpisode: "Wikipedia · sinopsis del episodio", wikiParagraph: "Wikipedia · párrafo de la sinopsis",
           partOf: "párrafo", ofN: "de", readOn: "Leer el artículo en Wikipedia",
@@ -174,7 +174,7 @@
           generating: "Generating question (LLM)…", retrieving: "Retrieving chunks and thinking…",
           langChanged: "Language changed: clips depend on the language, press “New question”.",
           correct: "🎉 Correct!", wrong: "😢 Wrong!",
-          season: "S", watch: "Watch on Instagram", audioEs: "clip with Spanish audio", audioEn: "clip with English audio",
+          season: "S", watch: "Watch on Instagram", clipDesc: "Clip description:", audioEs: "clip with Spanish audio", audioEn: "clip with English audio",
           distance: "distance", sent: "sent", notSent: "not sent",
           wikiEpisode: "Wikipedia · episode plot summary", wikiParagraph: "Wikipedia · plot summary paragraph",
           partOf: "paragraph", ofN: "of", readOn: "Read the article on Wikipedia",
@@ -365,7 +365,8 @@
                     <iframe class="clip" src="https://www.instagram.com/reel/${esc(s.clip.shortcode)}/embed"
                             scrolling="no" allowtransparency="true"></iframe>
                     <p class="hint">🎬 ${s.clip.audio_lang === "es" ? t("audioEs") : t("audioEn")} ·
-                    <a href="${esc(s.clip.ig_url)}" target="_blank" rel="noopener">${t("watch")}</a></p>`;
+                    <a href="${esc(s.clip.ig_url)}" target="_blank" rel="noopener">${t("watch")}</a></p>
+                    ${s.clip.visual ? `<p class="hint"><strong>${t("clipDesc")}</strong> ${esc(s.clip.visual)}</p>` : ""}`;
                 });
               }
             }
