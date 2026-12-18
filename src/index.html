@@ -305,7 +305,7 @@
             $("source").textContent = `📺 ${t("season")}${data.source.season} — ${data.source.title}`;
           if (data.shortcode) {
             $("clipBox").innerHTML = `
-              <iframe src="https://www.instagram.com/reel/${data.shortcode}/embed"
+              <iframe src="${esc(data.embed_url || `https://www.instagram.com/reel/${data.shortcode}/embed`)}"
                       scrolling="no" allowtransparency="true"></iframe>
               <p class="hint"><a href="${data.ig_url}" target="_blank" rel="noopener">${t("watch")}</a></p>`;
           }
@@ -362,7 +362,7 @@
                 det.addEventListener("toggle", () => {
                   if (!det.open || box.firstChild) return;
                   box.innerHTML = `
-                    <iframe class="clip" src="https://www.instagram.com/reel/${esc(s.clip.shortcode)}/embed"
+                    <iframe class="clip" src="${esc(s.clip.embed_url || `https://www.instagram.com/reel/${s.clip.shortcode}/embed`)}"
                             scrolling="no" allowtransparency="true"></iframe>
                     <p class="hint">🎬 ${s.clip.audio_lang === "es" ? t("audioEs") : t("audioEn")} ·
                     <a href="${esc(s.clip.ig_url)}" target="_blank" rel="noopener">${t("watch")}</a></p>

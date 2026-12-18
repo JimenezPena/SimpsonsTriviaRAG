@@ -28,6 +28,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
+from .media import shortcode_from_url
 from .config import (CHUNKS_DIR, CHUNKS_EN, CHUNKS_ES, IG_LINKS, TRANSCRIPTS_DIR,
                      ensure_dirs)
 
@@ -109,7 +110,7 @@ def main() -> None:
         if c_es is None or c_en is None:
             no_translation += 1
             continue
-        shortcode = link.get("shortcode") or link["ig_url"].rstrip("/").split("/")[-1]
+        shortcode = link.get("shortcode") or shortcode_from_url(link["ig_url"])
         rec = _clip_record(shortcode)
         if rec and rec.get("chunk_id") and rec["chunk_id"] != cid:
             stale += 1          # the clip was re-matched to another chunk

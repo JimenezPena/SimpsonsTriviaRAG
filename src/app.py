@@ -21,6 +21,7 @@ from flask import Flask, request, jsonify, send_from_directory
 from agentic import policy as agentic_policy
 from agentic import router as agentic_router
 from agentic.catalog import Catalog, load_indexed_from_chroma
+from spanish_align.media import embed_url
 import trivia_gen as tg   # reuses: load_vector_store, random_chunk, retrieve,
                           # ask_llm, TRIVIA_SYSTEM, ANSWER_SYSTEM, TOP_K, MAX_SEASON
 
@@ -303,7 +304,8 @@ def api_trivia_reveal():
         correct = bool(guess) and guess == tr["answer"].strip()[:1].upper()
         return jsonify({"correct": correct, "answer": tr["answer"],
                         "fun_fact": tr["fun_fact"], "source": q["source"],
-                        "ig_url": q["ig_url"], "shortcode": q["shortcode"]})
+                        "ig_url": q["ig_url"], "shortcode": q["shortcode"],
+                        "embed_url": embed_url(q["ig_url"])})
 
     correct = bool(guess) and guess == q["answer"].strip()[:1].upper()
     return jsonify({"correct": correct, "answer": q["answer"],

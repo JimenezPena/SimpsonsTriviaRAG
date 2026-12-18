@@ -28,6 +28,8 @@ import sqlite3
 import argparse
 import urllib.request
 import urllib.error
+
+from spanish_align.media import embed_url
 from dotenv import load_dotenv
 from langchain_chroma import Chroma
 from langchain_core.embeddings import Embeddings
@@ -298,6 +300,7 @@ def clip_for_chunk(season, title, line_start, line_end, lang=None):
         return None
     v = hits[0]
     return {"shortcode": v["shortcode"], "ig_url": v["ig_url"],
+            "embed_url": embed_url(v["ig_url"]),
             "audio_lang": v.get("audio_lang", "es"), "visual": v.get("visual")}
     
 

@@ -27,7 +27,8 @@ from .config import (
     CHUNKS_DIR, CHUNKS_ES, TRANSCRIPTS_DIR, MEDIA_DIR,
     REVIEW_QUEUE, IG_LINKS, CHUNKS_EN, CHUNK_EMBEDDINGS, ensure_dirs,
 )
-from .media import shortcode_from_url, delete_clip, media_stats
+from .media import (MAX_CAROUSEL_INDEX, delete_clip, expand_post, media_stats,
+                    shortcode_from_url, url_from_shortcode)
 from .models import Chunk, parse_episode_id
 from .chunk_match import (identify_chunk_top_k, match_status, parse_scope,
                           embed_clip)
@@ -463,10 +464,21 @@ def cmd_ingest(args) -> None:
         # a line may carry its own hint:  <url> S05  /  <url> S05E10
         url, _, hint = line.partition(" ")
         try:
-            ingest(url, keep_video=args.keep_video, redo=args.redo,
-                   scope=hint.strip() or args.scope)
+            # a post with several videos gives one clip per video (id POST~N)
+            items = expand_post(url, args.max_index)
         except Exception as e:  # a dead URL must not break the batch
             print(f"[ERR] {url}: {e}")
+            continue
+        if not items:
+            print(f"[SKIP] {url}: the post has no videos")
+        elif items != [url]:
+            print(f"{url}: {len(items)} video(s) -> " + ", ".join(map(shortcode_from_url, items)))
+        for item in items:
+            try:
+                ingest(item, keep_video=args.keep_video, redo=args.redo,
+                       scope=hint.strip() or args.scope)
+            except Exception as e:  # one bad video must not break the rest
+                print(f"[ERR] {item}: {e}")
 
 
 def cmd_reprocess_review(args) -> None:
@@ -506,7 +518,7 @@ def describe(limit: int | None = None, redo: bool = False,
         if data.get("visual") and not redo:
             continue
         sc = path.stem
-        url, score = urls.get(sc, (f"https://www.instagram.com/reel/{sc}/", None))
+        url, score = urls.get(sc, (url_from_shortcode(sc), None))
         todo.append((score if score is not None else 2.0, sc, url))
     todo.sort()
     total = len(todo)
@@ -553,6 +565,9 @@ def main() -> None:
     s = sub.add_parser("ingest", help="process clip(s)")
     s.add_argument("--url")
     s.add_argument("--urls", help="file with one URL per line")
+    s.add_argument("--max-index", type=int, default=MAX_CAROUSEL_INDEX,
+                   help="posts with several videos: look at slides 1..N (images are "
+                        "skipped; default %(default)s)")
     s.add_argument("--keep-video", action="store_true",
                    help="do not delete the video after transcription")
     s.add_argument("--redo", action="store_true",

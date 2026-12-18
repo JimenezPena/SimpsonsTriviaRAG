@@ -163,7 +163,7 @@ def rematch_clips(season: int) -> None:
             if chunk["season"] != season or status == "discard":
                 continue
 
-            url = item["ig_url"] if item else f"https://www.instagram.com/reel/{clip_id}/"
+            url = item["ig_url"] if item else cli.url_from_shortcode(clip_id)
             record = cli._new_record(clip_id, url, chunk, score)
             record.audio_lang = lang
             if status == "accept":
